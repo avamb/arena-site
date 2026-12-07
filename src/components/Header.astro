@@ -32,7 +32,7 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
       {langs.length > 1 ? (
         <form class="lang-menu" method="get">
           <label class="visually-hidden" for="lang-select">{t(lang, 'language')}</label>
-          <select id="lang-select" onchange="location.href=this.value">
+          <select id="lang-select">
             {langs.map((l) => <option value={switchTo(l.code)} selected={l.code === lang} lang={l.code} title={l.name}>{badge(l.code)}</option>)}
           </select>
           <Icon name="chevron-down" size={10} />
@@ -59,7 +59,7 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
     {langs.length > 1 && (
       <form class="lang-menu" method="get">
         <label class="visually-hidden" for="lang-select-menu">{t(lang, 'language')}</label>
-        <select id="lang-select-menu" onchange="location.href=this.value">
+        <select id="lang-select-menu">
           {langs.map((l) => <option value={switchTo(l.code)} selected={l.code === lang} lang={l.code} title={l.name}>{badge(l.code)}</option>)}
         </select>
         <Icon name="chevron-down" size={10} />
@@ -68,6 +68,8 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
   </div>
 </header>
 <script>
+  // Language selects navigate on change (no inline handler: the CSP has no 'unsafe-inline' for scripts).
+  document.querySelectorAll<HTMLSelectElement>('#lang-select, #lang-select-menu').forEach((s) => s.addEventListener('change', () => { location.href = s.value; }));
   const btn = document.querySelector<HTMLButtonElement>('.nav-toggle');
   const menu = document.getElementById('site-menu');
   if (btn && menu) {
