@@ -3,7 +3,8 @@
  * and ops/nginx/redirects.conf, ops/nginx/headers.conf (nginx). With --check it only verifies that
  * every entry of both YAML files is present in all four outputs (parity test, doc 33 §3.7a).
  */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { parse } from 'yaml';
 import { allRedirects } from './lib/legacy.mjs';
 
@@ -22,6 +23,31 @@ if (analyticsEndpoint) {
   const sources = (csp.match(/connect-src ([^;]*)/) ?? [])[1];
   if (sources === undefined) throw new Error('edge: headers.yaml has no connect-src to extend for ANALYTICS_ENDPOINT');
   if (!sources.split(/\s+/).includes(origin)) headers[0].values['Content-Security-Policy'] = csp.replace(/connect-src ([^;]*)/, `connect-src $1 ${origin}`);
+}
+
+// CSP without 'unsafe-inline' for scripts: hash every distinct inline executable <script> body in dist/**/*.html
+// (exact bytes between the tags; data blocks such as application/ld+json do not execute and need no hash).
+const htmlFiles = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? htmlFiles(`${dir}/${e.name}`) : e.name.endsWith('.html') ? [`${dir}/${e.name}`] : []));
+const inlineScriptHashes = () => {
+  if (!existsSync('dist')) throw new Error('edge: dist/ is missing, run astro build first (script-src hashes come from the built pages)');
+  const hashes = new Set();
+  for (const f of htmlFiles('dist')) {
+    const html = readFileSync(f, 'utf8');
+    for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
+      if (/\ssrc\s*=/i.test(m[1])) continue;
+      const type = (m[1].match(/\stype\s*=\s*["']?([^"'\s>]+)/i) ?? [])[1];
+      if (type && !/^(module|text\/javascript|application\/javascript)$/i.test(type)) continue;
+      if (m[2].trim() === '') continue;
+      hashes.add(`'sha256-${createHash('sha256').update(m[2]).digest('base64')}'`);
+    }
+    if (/<[a-z][^>]*\son[a-z]+\s*=/i.test(html.replace(/<script[\s\S]*?<\/script>/gi, ''))) throw new Error(`edge: ${f} has an inline event-handler attribute, which the CSP blocks`);
+  }
+  if (hashes.size > 40) throw new Error(`edge: ${hashes.size} inline script hashes (limit 40), review the inline scripts instead of growing the header`);
+  return [...hashes].sort();
+};
+for (const h of headers) {
+  const csp = h.values['Content-Security-Policy'];
+  if (csp?.includes('{{SCRIPT_HASHES}}')) h.values['Content-Security-Policy'] = csp.replace('{{SCRIPT_HASHES}}', inlineScriptHashes().join(' '));
 }
 
 const variants = (p) => (p.endsWith('*') ? [p] : p.endsWith('/') && p !== '/' ? [p, p.slice(0, -1)] : p.includes('.') ? [p] : [p, p + '/']);
