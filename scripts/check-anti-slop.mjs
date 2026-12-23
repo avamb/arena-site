@@ -20,12 +20,14 @@ const code = [...walk('src', ['.astro', '.svelte', '.css', '.ts'])];
 const findings = [];
 const flag = (file, line, rule, text) => findings.push({ file, line, rule, text: text.trim().slice(0, 100) });
 
+// The address of a rewritten old article is kept for its 301 (ABH-946): the exact slug is not copy, the rest of the line is checked.
+const KEPT_SLUG = /(?<![\w-])empowering-organizers-the-game-changing-shift-towards-direct-revenue-access(?![\w-])/g;
 const scan = (files, rules, exempt = {}) => {
   for (const file of files) {
     const lines = readFileSync(file, 'utf8').split('\n');
     lines.forEach((l, i) => {
       if (l.trimStart().startsWith('#') && /\.ya?ml$/.test(file)) return; // YAML comments (a # line in Markdown is a heading and is checked)
-      for (const [rule, re] of rules) if (re.test(l) && !(exempt[rule] ?? []).some((e) => file.split('\\').join('/').endsWith(e))) flag(file, i + 1, rule, l);
+      for (const [rule, re] of rules) if (re.test(l.replace(KEPT_SLUG, '')) && !(exempt[rule] ?? []).some((e) => file.split('\\').join('/').endsWith(e))) flag(file, i + 1, rule, l);
     });
   }
 };

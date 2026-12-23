@@ -1,61 +1,59 @@
 ---
-title: "Empowering organizers: the game-changing shift towards direct revenue access"
-description: "In the dynamic realm of event management, the way organizers access revenue from ticket sales has evolved into a critical concern"
-date: 2024-01-23
-updated: 2024-03-03
-cover: ./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/kartinka-02-pryamye-platezhi-3.jpg
+title: "Which Ticketing Platform Pays Organizers Right Away?"
+description: "Whose account receives ticket payments at ArenaSoldOut.com, Ticket Tailor, pretix, Eventbrite and Weezevent, and when the money reaches your bank."
+date: 2026-12-23
+author: marina-bakanova
+cover: ./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/cover.jpg
+cover_alt: "How ticket payments reach the organizer: first in their payment account, then in their bank account."
 legacy_url: "https://arenasoldout.com/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/"
-archive: true
 ---
 
-*In the dynamic realm of event management, the way organizers access revenue from ticket sales has evolved into a critical concern. Recent years have witnessed a significant paradigm shift as organizers increasingly prioritize the direct connection to sales and immediate receipt of funds from each ticket sold into their accounts. This shift is not just a preference but a strategic necessity, eliminating the risks associated with financial uncertainties posed by intermediaries in the industry*.
+Organizers get their money right away when the buyer pays straight into the organizer's account with a payment provider: this is how ArenaSoldOut.com, Ticket Tailor and pretix work. The money from every sale is immediately in your account with the payment provider, so it is already yours, and it moves to your bank account under the provider's rules. Eventbrite, Weezevent and many other platforms and marketplaces first collect the revenue themselves and pay it to you later, often only after the event.
 
-## **Navigating financial perils: the downside of relying on ticket operators and platforms**
+## Comparison
 
-Organizers have encountered unsettling situations where ticket operators and platforms, responsible for collecting ticket sales revenue, have either declared bankruptcy or delayed payments. Instances of such financial instabilities have sent shockwaves through the event industry, leaving organizers grappling with the consequences of disrupted cash flows. These scenarios underline the risks inherent in relying on intermediaries for the crucial revenue generated from ticket sales.
+Checked on 23 December 2026 against the companies' official pages. Terms change and may depend on the country, so open the links before you decide.
 
-## **The perilous consequences for organizers**
+| Platform | Who receives the buyer's payment | When the money is yours | When it is in your bank account |
+|---|---|---|---|
+| ArenaSoldOut.com ([payments](/payments)) | You, into your payment account | Right after each sale | Under your payment provider's rules |
+| [Ticket Tailor](https://www.tickettailor.com/en-us/payments) | You, into your Stripe, Square or PayPal account | Right after the sale | Under your payment provider's rules |
+| [pretix](https://pretix.eu/about/en/features/payment) | You, directly | Right after payment | Under the payment provider's rules; with Stripe usually within a few days, according to pretix |
+| [Eventbrite](https://www.eventbrite.com/help/en-us/articles/640593/when-do-i-get-paid/) (when paying through Eventbrite) | Eventbrite | After Eventbrite pays you out | Usually after the event; [payouts before it are also possible](https://www.eventbrite.com/blog/instant-payouts/). Terms depend on the country and account |
+| [Weezevent](https://weezevent.com/en-gb/our-prices/) | Weezevent | After Weezevent pays you out | Payouts every 15 days |
 
-![Empowering organizers: the game-changing shift towards direct revenue access](./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/kartinka-01-pryamye-platezhi-8.jpg)
+Eventbrite also has early payouts, before the event. They are not available to everyone: terms depend on the country and your account history, and some of these payouts carry a fee. Check what is available to you before sales start.
 
-The potential fallout from delayed or withheld payments is multifaceted. Organizers, who invest substantial resources in planning, marketing and executing events, find themselves in precarious financial positions when revenue collection is unsafe. From operational hiccups to compromising the quality of events due to budget constraints, the repercussions of such scenarios can be severe. Moreover, the reputational damage inflicted on organizers may take years to repair.
+## Two models
 
-## **Direct revenue access: a strategic imperative**
+**The money goes to your account.** The buyer pays, and the amount immediately goes to your account with the payment provider (acquirer). The platform does not receive this money and charges for its services separately. From the payment provider the money reaches your bank account under the provider's rules.
 
-![Empowering organizers: the game-changing shift towards direct revenue access](./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/kartinka-02-pryamye-platezhi-3.jpg)
+**The platform collects the money.** The platform or marketplace receives the payment and passes it to you on its own schedule. You do not need to open your own payment account, but you have to keep waiting for the platform to send you money that is already yours.
 
-The call for direct connectivity to ticket sales and the immediate transfer of funds directly to organizers’ accounts is not merely a logistical preference; it’s a strategic imperative. Platforms that prioritize this feature offer organizers a tactical advantage that permeates both short-term and long-term planning.
+## What this means in practice
 
-## **Immediate financial gratification as a tactical advantage**
+You usually have to pay the artists and pay for the venue and advertising before the event. When the money from tickets sold is already in your account, you pay from it. When it is with the platform, you pay out of your own pocket and wait for the payout.
 
-In the tactical realm, direct revenue access addresses cash flow concerns, allowing organizers to allocate funds efficiently. This ensures seamless event execution without the anxieties associated with delayed payments. Organizers can meet financial commitments, from vendor payments to marketing initiatives, with confidence, resulting in smoother operations and heightened event quality.
+Keep two things in mind. If your account with a payment provider is new, the first transfer to your bank may take longer than usual. And if the event is cancelled, you are the one who refunds the buyers, so do not spend all the revenue.
 
-## **Strategic benefits: building trust and stability**
+## How it works at ArenaSoldOut.com
 
-![Empowering organizers: the game-changing shift towards direct revenue access](./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/kartinka-03-pryamye-platezhi-16.jpg)
+The buyer pays into your Stripe, Flitt or AllPay (Israel) account. ArenaSoldOut.com does not receive or hold the buyer's money: you are the seller of the ticket. We charge for the platform's services separately. See [Pricing](/pricing). ArenaSoldOut.com support and specialists will quickly help you connect your payment provider account to the ticketing platform.
 
-From a strategic perspective, platforms ensuring direct connectivity and direct transfers play a vital role in building trust. Organizers can rely on a stable financial foundation, enhancing their ability to invest in future ventures and grow their business. The transparency and financial stability offered by such platforms become cornerstones for long-term partnerships and collaborations.
+From there the money goes from your account with the payment provider to your account at your bank. Ask your payment provider about its schedule before sales start.
 
-## **ArenaSoldOut.com: elevating direct revenue access to a new standard**
+What else to check before you sign up: [How to choose a ticketing platform](/blog/how-to-choose-a-ticketing-platform). [Start selling](/start).
 
-In the landscape of ticket platforms, ArenaSoldOut.com stands out by revolutionizing the concept of direct revenue access. Each organizer on this platform is seamlessly connected to their dedicated accounts (acquirings) for each event, allowing them to directly receive funds from purchasers for every ticket sold. This intrinsic feature adds unparalleled value, ensuring that the financial success of each event remains firmly in the hands of its organizer.
+## Frequently asked questions
 
-## **Conclusion: direct revenue access as a cornerstone advantage**
+### Does "right away" mean the money is in the bank the same day?
+No. But it is immediately **in your account** with the payment provider, so it is already yours. The provider transfers it to your bank on its own schedule.
 
-![Empowering organizers: the game-changing shift towards direct revenue access](./images/empowering-organizers-the-game-changing-shift-towards-direct-revenue-access/kartinka-04-pryamye-platezhi-platezhi-18.jpg)
+### Can the platform delay my payout?
+On platforms where the money from every sale immediately goes to your account, there is no dispute with the platform over revenue: it does not have your money. The payment provider's own rules still apply.
 
-In conclusion, **the demand for direct connectivity to sales and the immediate transfer of funds into organizers’ accounts** reflect a seismic shift in the industry’s financial landscape. Beyond a convenience, it stands as one of the **most robust advantages for event organizers**. Platforms that recognize and prioritize this need empower organizers not just tactically, by streamlining operations, but strategically, by fostering trust and stability. In an industry where financial uncertainties loom large, the ability to secure direct revenue access is more than a feature – it’s a game-changer that defines the success and resilience of event organizers**.**
+### What do I need for the money to come to me directly?
+Your own account with a payment provider the platform works with. For ArenaSoldOut.com these are Stripe, Flitt and AllPay.
 
-## YOU MIGHT ALSO LIKE:
-
-[Why STRESS Testing Ticket Platforms Matters: Benefits for Organizers and Buyers](/blog/why-stress-testing-ticket-platforms-matters-benefits-for-organizers-and-buyers)
-
-[Increasing ticket sales: Guide for event organizers](/blog/increasing-ticket-sales-guide-for-event-organizers)
-
-[Ticket platforms. Five generations.](/blog/ticket-platforms-five-generations)
-
-[Make own ticketing platform for 1000 USD. Myth or reality?](/blog/make-own-ticketing-platform-for-1000-usd-myth-or-reality)
-
-[Ticket Platforms: key features for organizers of Top events](/blog/ticket-platforms-key-features-for-organizers-of-top-events)
-
-[Tools for events from 5,000 to 100K+ participants: functional features of ticketing platforms](/blog/tools-for-events-from-5000-to-100k-participants-functional-features-of-ticketing-platforms)
+### Who refunds the buyer?
+In the direct model you issue the refund, and the money leaves your payment account.
