@@ -1,7 +1,7 @@
 title: "Bot do Telegram: crie um evento a partir de um cartaz"
 description: "Crie um evento com a foto de um cartaz, confirme o que o bot leu, adicione datas e equipe. Cada venda e reembolso chega ao seu grupo do Telegram em segundos."
 h1: Gerencie o evento pelo Telegram
-lead: "No Telegram você pode criar eventos, remarcar ou cancelar sessões, fazer reembolsos e enviar convites sem lugar marcado. A escolha de assentos específicos para convidados só está disponível no navegador."
+lead: "No Telegram você pode criar um evento, remarcar ou cancelar uma sessão, fazer reembolsos e enviar convites inclusive para assentos específicos. O mapa de assentos abre diretamente no Telegram. Você precisa de um navegador para importar a lista de convidados de um arquivo."
 related:
   - { label: Event Center no navegador, href: /#center }
   - { label: Venda no seu site ou no nosso, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "O que acontece com os ingressos se eu remarcar ou cancelar uma sessão?"
         a: "Você pode fazer as duas coisas no bot. Os ingressos continuam válidos na nova data. O cancelamento padrão não gera reembolsos automáticos."
       - q: "Como envio convites?"
-        a: "Na seção de ingressos gratuitos, escolha o evento, a data e a categoria. Para marcar lugares, abra a seleção de assentos no navegador."
+        a: "Na conversa privada com o bot, abra a seção de ingressos gratuitos, escolha “Emitir convites” e selecione o evento e a data. Se a sessão tiver mapa de assentos, abra a seleção de assentos. O mapa abre diretamente no Telegram. Se não houver mapa, escolha a categoria, indique o número de ingressos e envie a lista de convidados."
       - q: "Quem pode convidar um colega?"
         a: "O proprietário pode abrir a seção da equipe nas configurações do bot, escolher a opção de convite, informar o e-mail do colega e definir a função."
       - q: Funciona com o mapa de assentos?

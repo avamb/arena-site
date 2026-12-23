@@ -1,7 +1,7 @@
 title: "The organizer bot in Telegram: event from a poster"
 description: "Create an event from a poster photo, confirm what the bot read, add dates and team. Every sale and refund is posted to your Telegram group within seconds."
 h1: Run the event from Telegram
-lead: "In Telegram you can create an event, reschedule or cancel a session, issue refunds and send general admission invitations. You need a browser to select specific seats for guests."
+lead: "In Telegram you can create an event, reschedule or cancel a session, issue refunds and send invitations, including for specific seats: the seating plan opens right in Telegram. You need a browser to upload a guest list from a file."
 related:
   - { label: Event Center in the browser, href: /#center }
   - { label: Sell on your site or ours, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "What happens to tickets if I reschedule or cancel a session?"
         a: "You can do both in the bot. Tickets remain valid after rescheduling. A standard cancellation does not automatically refund buyers."
       - q: "How do I send invitations?"
-        a: "Under Free tickets, select the event, date and category. To assign specific seats, choose Select seats and continue in your browser."
+        a: "In a private chat with the bot, open Free tickets, choose Issue invitations, then select the event and date. If the session has a seating plan, choose Select seats and the plan opens right in Telegram. Without a plan, select a category, set the number of tickets and send the guest list."
       - q: "Who can invite a colleague to the team?"
         a: "The owner can open Team in the bot settings, choose Invite, enter the colleague’s email address and select a role."
       - q: Does it work with the seating plan?

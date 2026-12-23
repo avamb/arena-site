@@ -1,7 +1,7 @@
 title: "Bot Telegram per organizzatori: evento da una locandina"
 description: "Crea un evento da una foto della locandina, conferma ciò che ha letto, aggiungi date e team. Ogni vendita arriva nel tuo gruppo Telegram in pochi secondi."
 h1: Gestisci l'evento da Telegram
-lead: "Su Telegram puoi creare eventi, spostare o annullare una sessione, emettere rimborsi e inviare inviti a posto libero. Puoi scegliere posti specifici per gli ospiti solo nel browser."
+lead: "Su Telegram puoi creare un evento, spostare o annullare una sessione, emettere rimborsi e inviare inviti anche per posti specifici. La pianta della sala si apre direttamente in Telegram. Per caricare la lista degli ospiti da un file ti serve un browser."
 related:
   - { label: Event Center nel browser, href: /#center }
   - { label: Vendi sul tuo sito o sul nostro, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "Cosa succede ai biglietti se sposto o annullo una sessione?"
         a: "Puoi fare entrambe le cose nel bot. I biglietti restano validi per la nuova data. L’annullamento standard non comporta il rimborso automatico."
       - q: "Come invio gli inviti?"
-        a: "Nella sezione dei biglietti gratuiti scegli evento, data e categoria. Per assegnare posti specifici apri la selezione dei posti nel browser."
+        a: "Nella chat privata con il bot, apri la sezione dei biglietti gratuiti, scegli «Emetti inviti», poi seleziona l’evento e la data. Se per la sessione è disponibile la pianta della sala, apri la selezione dei posti. La pianta si apre direttamente in Telegram. Se non c’è una pianta, scegli la categoria, indica il numero di biglietti e invia la lista degli ospiti."
       - q: "Chi può invitare un collega?"
         a: "Il proprietario può aprire la sezione del team nelle impostazioni del bot, scegliere l’opzione di invito, inserire l’indirizzo email del collega e assegnargli un ruolo."
       - q: Funziona con la mappa dei posti?

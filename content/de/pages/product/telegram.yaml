@@ -1,7 +1,7 @@
 title: "Veranstalter-Bot in Telegram: Event aus einem Plakat"
 description: "Event aus einem Plakatfoto anlegen, Erkanntes bestätigen, Termine und Team ergänzen. Verkäufe und Erstattungen erscheinen in Sekunden in Ihrer Telegram-Gruppe."
 h1: Das Event aus Telegram führen
-lead: "In Telegram können Sie Veranstaltungen erstellen, Termine verschieben oder absagen, Erstattungen veranlassen und Einladungen mit freier Platzwahl versenden. Bestimmte Plätze für Gäste wählen Sie ausschließlich im Browser aus."
+lead: "In Telegram können Sie eine Veranstaltung erstellen, einen Termin verschieben oder absagen, Erstattungen veranlassen und Einladungen auch für bestimmte Plätze versenden. Der Saalplan öffnet sich direkt in Telegram. Zum Hochladen der Gästeliste als Datei brauchen Sie einen Browser."
 related:
   - { label: Event Center im Browser, href: /#center }
   - { label: Auf Ihrer oder unserer Website verkaufen, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "Was passiert mit den Tickets, wenn ich einen Termin verschiebe oder absage?"
         a: "Beides geht im Bot. Bei einer Verschiebung bleiben die Tickets gültig. Eine normale Absage löst keine automatische Erstattung aus."
       - q: "Wie versende ich Einladungen?"
-        a: "Wählen Sie unter den kostenlosen Tickets die Veranstaltung, das Datum und die Kategorie. Für feste Plätze öffnen Sie die Platzauswahl im Browser."
+        a: "Wählen Sie im privaten Chat mit dem Bot unter den kostenlosen Tickets „Einladungen ausstellen“ und dann die Veranstaltung und das Datum. Gibt es für den Termin einen Saalplan, öffnen Sie die Platzauswahl. Der Plan öffnet sich direkt in Telegram. Ohne Saalplan wählen Sie eine Kategorie, geben die Ticketanzahl an und senden die Gästeliste."
       - q: "Wer kann Teammitglieder einladen?"
         a: "Der Inhaber kann in den Bot-Einstellungen das Team öffnen, die Einladungsfunktion wählen, die E-Mail-Adresse eingeben und eine Rolle vergeben."
       - q: Funktioniert er mit dem Saalplan?

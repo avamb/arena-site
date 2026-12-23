@@ -1,7 +1,7 @@
 title: "Bot organizatora w Telegramie: wydarzenie z plakatu"
 description: "Utwórz wydarzenie ze zdjęcia plakatu, potwierdź to, co odczytał bot, dodaj terminy i zespół. Każda sprzedaż i zwrot trafia na grupę Telegram w kilka sekund."
 h1: Prowadź wydarzenie z Telegramu
-lead: "W Telegramie możesz utworzyć wydarzenie, zmienić termin lub odwołać seans, zlecić zwrot i wysłać zaproszenia bez przypisanych miejsc. Konkretne miejsca dla gości wybierzesz tylko w przeglądarce."
+lead: "W Telegramie możesz utworzyć wydarzenie, zmienić termin seansu lub go odwołać, zlecić zwrot i wysłać zaproszenia także na konkretne miejsca. Plan sali otwiera się bezpośrednio w Telegramie. Do wczytania listy gości z pliku potrzebujesz przeglądarki."
 related:
   - { label: Event Center w przeglądarce, href: /#center }
   - { label: Sprzedaż na twojej stronie lub naszej, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "Co z biletami po zmianie terminu lub odwołaniu seansu?"
         a: "Obie operacje wykonasz w bocie. Po zmianie terminu bilety zachowują ważność. Zwykłe odwołanie seansu nie powoduje automatycznego zwrotu pieniędzy."
       - q: "Jak wysłać zaproszenia?"
-        a: "W sekcji bezpłatnych biletów wybierz wydarzenie, datę i kategorię. Aby przypisać konkretne miejsca, otwórz wybór miejsc w przeglądarce."
+        a: "Na prywatnym czacie z botem otwórz sekcję bezpłatnych biletów, wybierz „Wystaw zaproszenia”, a następnie wydarzenie i datę. Jeśli seans ma plan sali, otwórz wybór miejsc. Plan otworzy się bezpośrednio w Telegramie. Jeśli nie ma planu, wybierz kategorię, podaj liczbę biletów i wyślij listę gości."
       - q: "Kto może zaprosić współpracownika?"
         a: "Właściciel może otworzyć sekcję zespołu w ustawieniach bota, wybrać opcję zaproszenia, podać adres e-mail współpracownika i przypisać mu rolę."
       - q: Czy działa z planem sali?

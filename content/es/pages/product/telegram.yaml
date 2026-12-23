@@ -1,7 +1,7 @@
 title: "El bot de organizador en Telegram: evento desde un cartel"
 description: "Crea un evento desde la foto de un cartel, confirma lo que leyó el bot, añade fechas y equipo. Cada venta y reembolso llega a tu grupo de Telegram en segundos."
 h1: Gestiona el evento desde Telegram
-lead: "En Telegram puedes crear eventos, cambiar la fecha de una sesión o cancelarla, tramitar reembolsos y enviar invitaciones sin asiento asignado. Solo puedes elegir asientos concretos para tus invitados en el navegador."
+lead: "En Telegram puedes crear un evento, cambiar la fecha de una sesión o cancelarla, tramitar reembolsos y enviar invitaciones con o sin asiento asignado. El plano de asientos se abre en el propio Telegram. Necesitas un navegador para subir la lista de invitados desde un archivo."
 related:
   - { label: Event Center en el navegador, href: /#center }
   - { label: Vende en tu sitio o en el nuestro, href: /product/sell }
@@ -32,7 +32,7 @@ sections:
       - q: "¿Qué pasa con las entradas si cambio la fecha o cancelo una sesión?"
         a: "Puedes hacer ambas cosas en el bot. Las entradas siguen siendo válidas al cambiar la fecha. La cancelación normal no genera reembolsos automáticos."
       - q: "¿Cómo envío invitaciones?"
-        a: "En la sección de entradas gratuitas, elige el evento, la fecha y la categoría. Para asignar asientos, abre la selección de asientos en el navegador."
+        a: "En un chat privado con el bot, abre «Entradas gratuitas», pulsa «Emitir invitaciones» y elige el evento y la fecha. Si la sesión tiene plano de asientos, pulsa «Elegir asientos» y el plano se abrirá en el propio Telegram. Si no hay plano, elige la categoría, indica el número de entradas y envía la lista de invitados."
       - q: "¿Quién puede invitar a un compañero?"
         a: "El propietario puede abrir la sección del equipo en los ajustes del bot, elegir la opción de invitar, introducir el correo del compañero y asignarle un rol."
       - q: ¿Funciona con el plano de asientos?
