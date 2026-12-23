@@ -19,7 +19,7 @@ sections:
       - { title: Trasy koncertowe, text: "Jeden spektakl, wiele miast i terminów, strona dla każdego promotora z własnym linkiem.", link: { label: Dla tras koncertowych →, href: /solutions/concert-tours } }
       - { title: Warsztaty i szkolenia, text: "Małe grupy, cykliczne terminy, własne e-maile i język prowadzącego.", link: { label: Dla prowadzących →, href: /solutions/master-classes } }
       - { title: Obiekty i kluby, text: "Własny obiekt, wiele wydarzeń w miesiącu, jeden plan sali używany wielokrotnie, osobne warunki.", link: { label: Dla obiektów →, href: /solutions/venues } }
-      - { title: Strony na WordPressie, text: "Wtyczka z zamówieniami WooCommerce; sklep dalej działa, bilety pochodzą z ArenaSoldOut.com.", link: { label: Dla stron WordPress →, href: /solutions/wordpress } }
+      - { title: Strony na WordPressie, text: "Dodaj widget biletowy do dowolnej strony WordPress za pomocą trzech linii kodu.", link: { label: Dla stron WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Zacznij sprzedaż już dziś

@@ -1,7 +1,7 @@
 title: "Veranstalter-Bot in Telegram: Event aus einem Plakat"
 description: "Event aus einem Plakatfoto anlegen, Erkanntes bestätigen, Termine und Team ergänzen. Verkäufe und Erstattungen erscheinen in Sekunden in Ihrer Telegram-Gruppe."
 h1: Das Event aus Telegram führen
-lead: Das Event Center lebt auch im Bot. Ein Foto des Plakats genügt zum Start; jedes gelesene Feld ist eine Schaltfläche zum Bestätigen, ohne Sie wird nichts veröffentlicht.
+lead: "In Telegram können Sie Veranstaltungen erstellen, Termine verschieben oder absagen, Erstattungen veranlassen und Einladungen mit freier Platzwahl versenden. Bestimmte Plätze für Gäste wählen Sie ausschließlich im Browser aus."
 related:
   - { label: Event Center im Browser, href: /#center }
   - { label: Auf Ihrer oder unserer Website verkaufen, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "Nein. Dasselbe Event Center funktioniert im Browser auf ArenaSoldOut.com, und das Team kann alles für Sie einrichten. Telegram ist ein Weg, für Veranstalter, die im Messenger zu Hause sind."
       - q: Welche Sprachen spricht der Bot?
         a: Heute Englisch, Russisch und Spanisch; weitere folgen den Sprachen der Website.
-      - q: Kann mein Team ihn nutzen?
-        a: Ja. Fügen Sie Teammitglieder mit Rollen hinzu; die Verkaufsgruppe kann alle einschließen, die Bestellungen sehen müssen.
+      - q: "Wie veranlasse ich eine Erstattung in Telegram?"
+        a: "Öffnen Sie im privaten Chat mit dem Bot die Bestellung und wählen Sie die Erstattung aus. Prüfen Sie vor der Bestätigung den Betrag."
+      - q: "Was passiert mit den Tickets, wenn ich einen Termin verschiebe oder absage?"
+        a: "Beides geht im Bot. Bei einer Verschiebung bleiben die Tickets gültig. Eine normale Absage löst keine automatische Erstattung aus."
+      - q: "Wie versende ich Einladungen?"
+        a: "Wählen Sie unter den kostenlosen Tickets die Veranstaltung, das Datum und die Kategorie. Für feste Plätze öffnen Sie die Platzauswahl im Browser."
+      - q: "Wer kann Teammitglieder einladen?"
+        a: "Der Inhaber kann in den Bot-Einstellungen das Team öffnen, die Einladungsfunktion wählen, die E-Mail-Adresse eingeben und eine Rolle vergeben."
       - q: Funktioniert er mit dem Saalplan?
         a: Der Bot legt Events mit Kategorien und Terminen an; ein Saalplan wird vom Team gebaut und dem Event zugeordnet.
   - type: cta

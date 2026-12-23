@@ -19,7 +19,7 @@ sections:
       - { title: Tour di concerti, text: "Uno spettacolo, molte città e date, una pagina per ogni promoter con il suo link.", link: { label: Per i tour di concerti →, href: /solutions/concert-tours } }
       - { title: Masterclass e formazione, text: "Piccoli gruppi, date ricorrenti, le e-mail e la lingua di chi ospita.", link: { label: Per chi ospita →, href: /solutions/master-classes } }
       - { title: Strutture e club, text: "La tua struttura, molti eventi al mese, una mappa dei posti riutilizzata, condizioni a parte.", link: { label: Per le strutture →, href: /solutions/venues } }
-      - { title: Siti WordPress, text: "Plugin con ordini WooCommerce; il negozio continua a funzionare, i biglietti arrivano da ArenaSoldOut.com.", link: { label: Per i siti WordPress →, href: /solutions/wordpress } }
+      - { title: Siti WordPress, text: "Inserisci il widget di biglietteria in qualsiasi pagina WordPress con tre righe di codice.", link: { label: Per i siti WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Inizia a vendere oggi

@@ -19,7 +19,7 @@ sections:
       - { title: Концертні тури, text: "Одне шоу, багато міст і дат, сторінка на кожного промоутера з власним посиланням.", link: { label: Для концертних турів →, href: /solutions/concert-tours } }
       - { title: Майстер-класи й тренінги, text: "Малі групи, регулярні дати, власні листи та мова ведучого.", link: { label: Для ведучих →, href: /solutions/master-classes } }
       - { title: Майданчики та клуби, text: "Ваш власний майданчик, багато заходів на місяць, одна схема залу використовується повторно, окремі умови.", link: { label: Для майданчиків →, href: /solutions/venues } }
-      - { title: Сайти на WordPress, text: "Плагін із замовленнями WooCommerce; магазин продовжує працювати, квитки надходять з ArenaSoldOut.com.", link: { label: Для сайтів на WordPress →, href: /solutions/wordpress } }
+      - { title: Сайти на WordPress, text: "Додайте віджет квитків на будь-яку сторінку WordPress трьома рядками коду.", link: { label: Для сайтів на WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Почніть продаж сьогодні

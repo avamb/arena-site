@@ -19,7 +19,7 @@ sections:
       - { title: Giras de conciertos, text: "Un espectáculo, muchas ciudades y fechas, una página por promotor con su propio enlace.", link: { label: Para giras de conciertos →, href: /solutions/concert-tours } }
       - { title: Clases magistrales y formaciones, text: "Grupos pequeños, fechas recurrentes, los correos y el idioma del propio anfitrión.", link: { label: Para anfitriones →, href: /solutions/master-classes } }
       - { title: Recintos y clubes, text: "Tu propio recinto, muchos eventos al mes, un plano de asientos reutilizado, condiciones aparte.", link: { label: Para recintos →, href: /solutions/venues } }
-      - { title: Sitios en WordPress, text: "Plugin con pedidos de WooCommerce; la tienda sigue funcionando, las entradas vienen de ArenaSoldOut.com.", link: { label: Para sitios WordPress →, href: /solutions/wordpress } }
+      - { title: Sitios en WordPress, text: "Añade el widget de entradas a cualquier página de WordPress con tres líneas de código.", link: { label: Para sitios WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Empieza a vender hoy

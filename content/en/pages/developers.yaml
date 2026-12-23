@@ -1,6 +1,6 @@
 # Developers page. Not on the home page by founders' decision; linked from the footer.
 title: "For developers: three lines on any site"
-description: "Embed the ticket widget with three lines, or use the public API: event bundle in one call, signed webhooks, scoped keys, widget events, WordPress plugin."
+description: "Embed the ticket widget with three lines, or use the public API: event bundle in one call, signed webhooks, scoped keys, widget events."
 h1: Three lines on any site
 lead: The widget is a web component. Drop it on any page, style it with CSS variables, listen to its events. Everything else is a public API with signed webhooks.
 sections:
@@ -33,8 +33,8 @@ sections:
         text: Orders, payments, refunds and session changes are delivered to your endpoint with a signature you verify. Retries with backoff.
       - title: Scoped API keys
         text: A key sees one organization and only the scopes you grant. Rotate and revoke keys in the Event Center.
-      - title: WordPress plugin
-        text: Orders land in WooCommerce, the shop keeps working, the seating plan and the ticket come from ArenaSoldOut.com. The plugin is how two clients moved from ArenaSoldOut.com with zero downtime.
+      - title: WordPress integration
+        text: "Add the ticket widget to any WordPress page with three lines of code. Two clients moved from their previous ticketing system with zero downtime."
       - title: Imports
         text: Sessions, seating plans and customers imported from ArenaSoldOut.com. Other systems through the event bundle and a CSV of customers.
       - title: OpenAPI

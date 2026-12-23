@@ -1,5 +1,5 @@
 title: "Partnerzy: obiekty, promotorzy, agencje WP, developerzy"
-description: "Obiekty, promotorzy, agencje WordPress i developerzy współpracują z ArenaSoldOut.com: strony promotorów, wtyczka, widget, API, osobne warunki dla obiektów."
+description: "Obiekty, promotorzy, agencje WordPress i developerzy współpracują z ArenaSoldOut.com: strony promotorów, widget, API, osobne warunki dla obiektów."
 h1: Partnerzy
 lead: Obiekty, które gospodarzą wydarzenia, promotorzy, którzy je sprzedają, agencje, które budują strony organizatorów, developerzy, którzy integrują. Każdy ma miejsce w platformie i osobę w zespole, z którą może porozmawiać.
 related:
@@ -14,7 +14,7 @@ sections:
     items:
       - { title: Obiekty, text: "Stały obiekt wnosi swój plan raz i oferuje go każdemu organizatorowi, który go wynajmuje; osobne warunki z procentem ceny biletu.", link: { label: Obiekty i kluby →, href: /solutions/venues } }
       - { title: Promotorzy, text: "Strona dla każdego promotora z własnym linkiem i kodami; organizator widzi każdy kanał, promotor widzi swój.", link: { label: Gdzie sprzedajesz →, href: /product/sell } }
-      - { title: Agencje WordPress, text: "Wtyczka wprowadza zamówienia do WooCommerce; widget pasuje do każdego motywu. Zespół wspiera agencję podczas uruchomienia.", link: { label: WordPress →, href: /solutions/wordpress } }
+      - { title: Agencje WordPress, text: "Dodaj widget biletowy do dowolnej strony WordPress za pomocą trzech linii kodu.", link: { label: WordPress →, href: /solutions/wordpress } }
       - { title: Developerzy, text: "Publiczne API, pakiet wydarzenia jednym wywołaniem, podpisane webhooki, klucze z zakresami, zdarzenia widgetu; importy z ArenaSoldOut.com i innych systemów.", link: { label: Dla developerów →, href: /developers } }
   - type: faq
     id: questions

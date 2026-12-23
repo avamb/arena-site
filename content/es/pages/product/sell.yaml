@@ -1,11 +1,11 @@
 title: "Vende entradas en tu sitio o en una página que alojamos"
-description: "Inserta el widget con tres líneas, usa el plugin de WordPress o comparte una página alojada. Los compradores pagan en tu cuenta de pagos en ambos casos."
+description: "Integración con WordPress. Añade el widget de entradas a cualquier página de WordPress con tres líneas de código."
 h1: En tu sitio o en el nuestro. El dinero va a ti en ambos casos.
 lead: Dos formas de vender, un solo Event Center detrás. Inserta el widget en el sitio que ya tienes, o comparte una página alojada que creamos en minutos. Cada pedido llega a tu propia cuenta de pagos.
 related:
   - { label: Planos de asientos que coinciden con el recinto, href: /product/seating, text: "Envía un PDF, un boceto o una tabla de filas; dibujamos el plano gratis." }
   - { label: Pagos en tu propia cuenta, href: /payments, text: "Proveedores por país, estados, cómo conectar." }
-  - { label: Sitios WordPress, href: /solutions/wordpress, text: "Plugin con pedidos de WooCommerce, dos clientes se pasaron desde ArenaSoldOut.com sin tiempo de inactividad." }
+  - { label: Sitios WordPress, href: /solutions/wordpress, text: "Añade el widget de entradas a cualquier página de WordPress con tres líneas de código. Dos clientes cambiaron de sistema de venta de entradas sin interrupciones." }
 sections:
   - type: ways
     id: ways
@@ -16,7 +16,7 @@ sections:
         text: "Tu sitio es la caja. Inserta el widget de entradas en cualquier página: WordPress, Tilda, Wix, Webflow o código propio. Los compradores nunca salen de tu dominio."
         bullets:
           - Widget en cualquier sitio, tres líneas de código
-          - Plugin de WordPress con pedidos de WooCommerce
+          - Integración con WordPress
           - Tus colores, tus fuentes, tu idioma
       - title: No tienes un sitio web
         text: "Alojamos la página de venta: tickets.arenasoldout.com/tu-nombre/tu-evento. Comparte un solo enlace en redes sociales, mensajería y en el cartel."

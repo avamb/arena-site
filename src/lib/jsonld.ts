@@ -7,6 +7,7 @@ import type { Author } from './data';
 import { org, siteUrl, hosts } from '@config';
 import { plain, fill } from './inline';
 import { tariff } from './data';
+import { definition } from './definitions';
 import type { CollectionEntry } from 'astro:content';
 
 export type JsonLdInput = {
@@ -40,9 +41,10 @@ export function person(a: Author): Person {
   };
 }
 
-export function organization(): Organization {
+export function organization(lang = 'en'): Organization {
   return {
     '@type': 'Organization',
+    description: definition(lang),
     '@id': `${siteUrl}/#organization`,
     name: org.name,
     legalName: org.legalName,
@@ -120,7 +122,7 @@ export function buildGraph(input: JsonLdInput): Graph {
     isPartOf: { '@id': `${siteUrl}/#website` },
     about: { '@id': `${siteUrl}/#organization` },
   };
-  const graph: Thing[] = [organization(), website(), page];
+  const graph: Thing[] = [organization(input.lang), website(), page];
   if (input.breadcrumbs && input.breadcrumbs.length > 1) graph.push(breadcrumbs(input.breadcrumbs));
   if (input.pricing) graph.push(ticketingService(input.pricing));
   if (input.faq && input.faq.length) graph.push(faqPage(input.faq, input.path));

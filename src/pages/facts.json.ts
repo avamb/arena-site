@@ -2,11 +2,13 @@
 import type { APIRoute } from 'astro';
 import { facts, tariff, venueCap, clients, getProviders, getMarkets, getPricing, getChangelog } from '@/lib/data';
 import { siteUrl, org, languages } from '@config';
+import { definitions } from '@/lib/definitions';
 
 export const GET: APIRoute = async () => {
   const [providers, markets, pricing, changelog] = await Promise.all([getProviders(), getMarkets(), getPricing(), getChangelog()]);
   const body = {
     $schema: `${siteUrl}/facts.json`,
+    definitions,
     organization: { name: org.name, legalName: org.legalName, since: org.foundingYear, region: org.region, url: siteUrl },
     updated: facts.updated.toISOString().slice(0, 10),
     capabilities: facts.capabilities.map((c) => ({ name: c.name, status: c.status, since: c.since?.toISOString().slice(0, 10), note: c.note })),

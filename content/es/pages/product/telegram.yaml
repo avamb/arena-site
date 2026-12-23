@@ -1,7 +1,7 @@
 title: "El bot de organizador en Telegram: evento desde un cartel"
 description: "Crea un evento desde la foto de un cartel, confirma lo que leyó el bot, añade fechas y equipo. Cada venta y reembolso llega a tu grupo de Telegram en segundos."
 h1: Gestiona el evento desde Telegram
-lead: El Event Center también vive en el bot. Basta la foto del cartel para empezar; cada lectura es un botón para confirmar, nada se publica sin ti.
+lead: "En Telegram puedes crear eventos, cambiar la fecha de una sesión o cancelarla, tramitar reembolsos y enviar invitaciones sin asiento asignado. Solo puedes elegir asientos concretos para tus invitados en el navegador."
 related:
   - { label: Event Center en el navegador, href: /#center }
   - { label: Vende en tu sitio o en el nuestro, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "No. El mismo Event Center funciona en el navegador en ArenaSoldOut.com, y el equipo puede configurarlo todo por ti. Telegram es una forma, para organizadores que viven en el mensajero."
       - q: ¿Qué idiomas habla el bot?
         a: Inglés, ruso y español hoy; más idiomas seguirán a los del sitio.
-      - q: ¿Puede usarlo mi equipo?
-        a: Sí. Añade miembros del equipo con roles; el grupo de ventas puede incluir a todos los que necesiten ver los pedidos.
+      - q: "¿Cómo tramito un reembolso en Telegram?"
+        a: "En el chat privado con el bot, abre el pedido y elige la opción de reembolso. Revisa el importe antes de confirmar."
+      - q: "¿Qué pasa con las entradas si cambio la fecha o cancelo una sesión?"
+        a: "Puedes hacer ambas cosas en el bot. Las entradas siguen siendo válidas al cambiar la fecha. La cancelación normal no genera reembolsos automáticos."
+      - q: "¿Cómo envío invitaciones?"
+        a: "En la sección de entradas gratuitas, elige el evento, la fecha y la categoría. Para asignar asientos, abre la selección de asientos en el navegador."
+      - q: "¿Quién puede invitar a un compañero?"
+        a: "El propietario puede abrir la sección del equipo en los ajustes del bot, elegir la opción de invitar, introducir el correo del compañero y asignarle un rol."
       - q: ¿Funciona con el plano de asientos?
         a: El bot crea eventos con categorías y fechas; el plano de asientos lo construye el equipo y se asocia al evento.
   - type: cta

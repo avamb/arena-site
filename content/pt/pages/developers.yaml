@@ -1,5 +1,5 @@
 title: "Para desenvolvedores: três linhas em qualquer site"
-description: "Incorpore o widget com três linhas ou use a API pública: pacote do evento em uma chamada, webhooks assinados, chaves com escopo, plugin WordPress."
+description: "Incorpore o widget com três linhas ou use a API pública: pacote do evento em uma chamada, webhooks assinados, chaves com escopo."
 h1: Três linhas em qualquer site
 lead: O widget é um web component. Coloque em qualquer página, estilize com variáveis CSS, escute seus eventos. Todo o resto é uma API pública com webhooks assinados.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Pedidos, pagamentos, reembolsos e mudanças de sessão são entregues ao seu endpoint com uma assinatura que você verifica. Novas tentativas com backoff.
       - title: Chaves de API com escopo
         text: Uma chave enxerga uma organização e apenas os escopos que você conceder. Gire e revogue chaves no Event Center.
-      - title: Plugin WordPress
-        text: Os pedidos chegam ao WooCommerce, a loja continua funcionando, o mapa de assentos e o ingresso vêm do ArenaSoldOut.com. O plugin é como dois clientes migraram do ArenaSoldOut.com sem nenhuma interrupção.
+      - title: Integração com WordPress
+        text: "Adicione o widget de ingressos a qualquer página do WordPress com três linhas de código. Dois clientes migraram do sistema de ingressos anterior sem interrupções."
       - title: Importações
         text: Sessões, mapas de assentos e clientes importados do ArenaSoldOut.com. Outros sistemas pelo pacote de evento e um CSV de clientes.
       - title: OpenAPI

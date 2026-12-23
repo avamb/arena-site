@@ -16,7 +16,7 @@ capabilities:
   - name: Ticket widget <arena-tickets> on any site (three lines of code)
     status: yes
     since: 2026-09-20
-  - name: WordPress plugin with WooCommerce orders
+  - name: "WordPress integration: the ticket widget on any WordPress page"
     status: yes
   - name: Organizer in Telegram, event created from a poster photo with confirmation buttons
     status: yes
@@ -47,7 +47,7 @@ capabilities:
     status: yes
   - name: Public API, event-bundle import in one call, signed webhooks, scoped API keys, widget events arena:*
     status: yes
-  - name: Import from ArenaSoldOut.com (sessions, seating plans, customers); two clients moved with zero downtime
+  - name: "Import of sessions, seating plans and customers: two clients moved from their previous ticketing system with zero downtime"
     status: yes
   - name: Event Center in the browser (orders, tickets, refunds, invitations, sessions, team)
     status: yes

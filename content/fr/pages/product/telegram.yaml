@@ -1,7 +1,7 @@
 title: "Bot organisateur Telegram : un événement depuis une affiche"
 description: "Créez un événement depuis une affiche : le bot lit, vous confirmez, ajoutez dates et équipe. Chaque vente arrive dans le groupe Telegram en quelques secondes."
 h1: Gérez l'événement depuis Telegram
-lead: L'Event Center vit aussi dans le bot. Une photo de l'affiche suffit pour commencer ; chaque lecture est un bouton à confirmer, rien n'est publié sans vous.
+lead: "Sur Telegram, vous pouvez créer un événement, déplacer ou annuler une séance, effectuer un remboursement et envoyer des invitations en placement libre. Le choix de places précises pour vos invités se fait uniquement dans le navigateur."
 related:
   - { label: Event Center dans le navigateur, href: /#center }
   - { label: Vendre sur votre site ou sur le nôtre, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "Non. Le même Event Center fonctionne dans le navigateur sur ArenaSoldOut.com, et l'équipe peut tout configurer pour vous. Telegram est une voie parmi d'autres, pour les organisateurs qui vivent dans la messagerie."
       - q: Quelles langues parle le bot ?
         a: Anglais, russe et espagnol aujourd'hui ; d'autres suivent selon les langues du site.
-      - q: Mon équipe peut-elle l'utiliser ?
-        a: Oui. Ajoutez des membres de l'équipe avec des rôles ; le groupe de ventes peut inclure tous ceux qui doivent voir les commandes.
+      - q: "Comment effectuer un remboursement sur Telegram ?"
+        a: "Dans la conversation privée avec le bot, ouvrez la commande et choisissez le remboursement. Vérifiez le montant avant de confirmer."
+      - q: "Que deviennent les billets si je déplace ou annule une séance ?"
+        a: "Le bot permet les deux opérations. En cas de report, les billets restent valables. Une annulation standard ne déclenche aucun remboursement automatique."
+      - q: "Comment envoyer des invitations ?"
+        a: "Dans la rubrique des billets gratuits, choisissez l’événement, la date et la catégorie. Pour attribuer des places précises, ouvrez la sélection des places dans le navigateur."
+      - q: "Qui peut inviter un collègue ?"
+        a: "Le propriétaire peut ouvrir la rubrique de l’équipe dans les paramètres du bot, choisir l’option d’invitation, saisir l’adresse e-mail du collègue et lui attribuer un rôle."
       - q: Fonctionne-t-il avec le plan de salle ?
         a: Le bot crée des événements avec des catégories et des dates ; un plan de salle est intégré par l'équipe et rattaché à l'événement.
   - type: cta

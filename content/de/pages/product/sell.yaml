@@ -1,11 +1,11 @@
 title: "Tickets auf Ihrer Website oder unserer Seite verkaufen"
-description: "Widget mit drei Zeilen einbinden, WordPress-Plugin nutzen oder gehostete Verkaufsseite teilen. Käufer zahlen in beiden Fällen auf Ihr eigenes Zahlungskonto."
+description: "WordPress-Integration. Binden Sie das Ticket-Widget mit drei Zeilen Code auf jeder WordPress-Seite ein."
 h1: Ihre Website oder unsere. Das Geld geht in beiden Fällen an Sie.
 lead: Zwei Wege zum Verkauf, ein Event Center dahinter. Binden Sie das Widget in die Website ein, die Sie schon haben, oder teilen Sie eine gehostete Seite, die wir in Minuten anlegen. Jede Bestellung landet auf Ihrem eigenen Zahlungskonto.
 related:
   - { label: "Saalpläne, die zur Spielstätte passen", href: /product/seating, text: "Senden Sie ein PDF, eine Skizze oder eine Tabelle mit Reihen; wir zeichnen den Plan kostenlos." }
   - { label: Zahlungen auf Ihr eigenes Konto, href: /payments, text: "Anbieter nach Land, Status, so verbinden Sie." }
-  - { label: WordPress-Websites, href: /solutions/wordpress, text: "Plugin mit WooCommerce-Bestellungen, zwei Kunden sind ohne Ausfallzeit von ArenaSoldOut.com umgezogen." }
+  - { label: WordPress-Websites, href: /solutions/wordpress, text: "Binden Sie das Ticket-Widget mit drei Zeilen Code auf jeder WordPress-Seite ein. Zwei Kunden wechselten ohne Ausfallzeit von ihrem bisherigen Ticketsystem." }
 sections:
   - type: ways
     id: ways
@@ -16,7 +16,7 @@ sections:
         text: "Ihre Website ist der Checkout. Binden Sie das Ticket-Widget in jede Seite ein: WordPress, Tilda, Wix, Webflow oder individueller Code. Käufer verlassen Ihre Domain nie."
         bullets:
           - Widget auf jeder Website, drei Zeilen Code
-          - WordPress-Plugin mit WooCommerce-Bestellungen
+          - WordPress-Integration
           - Ihre Farben, Ihre Schriften, Ihre Sprache
       - title: Sie haben keine Website
         text: "Wir hosten die Verkaufsseite: tickets.arenasoldout.com/ihr-name/ihr-event. Teilen Sie einen Link in sozialen Netzwerken, Messengern und auf dem Plakat."

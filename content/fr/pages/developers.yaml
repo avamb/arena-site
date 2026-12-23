@@ -1,5 +1,5 @@
 title: "Pour les développeurs : trois lignes sur n'importe quel site"
-description: "Intégrez le widget de billetterie en trois lignes, ou utilisez l'API publique : lot d'événement en un appel, webhooks signés, clés limitées, plugin WordPress."
+description: "Intégrez le widget de billetterie en trois lignes, ou utilisez l'API publique : lot d'événement en un appel, webhooks signés, clés limitées."
 h1: Trois lignes sur n'importe quel site
 lead: Le widget est un composant web. Placez-le sur n'importe quelle page, stylez-le avec des variables CSS, écoutez ses événements. Tout le reste est une API publique avec des webhooks signés.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Commandes, paiements, remboursements et changements de séance sont livrés à votre point de terminaison avec une signature que vous vérifiez. Nouvelles tentatives avec temporisation progressive.
       - title: Clés d'API à portée limitée
         text: Une clé voit une seule organisation et uniquement les droits que vous accordez. Renouvelez et révoquez les clés dans l'Event Center.
-      - title: Plugin WordPress
-        text: Les commandes arrivent dans WooCommerce, la boutique continue de fonctionner, le plan de salle et le billet viennent d'ArenaSoldOut.com. Le plugin est la façon dont deux clients ont migré depuis l'ancien ArenaSoldOut.com sans aucune interruption.
+      - title: Intégration WordPress
+        text: "Ajoutez le widget de billetterie à toute page WordPress en trois lignes de code. Deux clients ont quitté leur ancien système de billetterie sans interruption de service."
       - title: Imports
         text: Séances, plans de salle et clients importés depuis ArenaSoldOut.com. D'autres systèmes via le lot d'événement et un CSV de clients.
       - title: OpenAPI

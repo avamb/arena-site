@@ -1,5 +1,5 @@
 title: "Für Entwickler: drei Zeilen auf jeder Website"
-description: "Ticket-Widget mit drei Zeilen einbetten oder die öffentliche API nutzen: Event-Bundle in einem Aufruf, signierte Webhooks, Keys mit Scopes, WordPress-Plugin."
+description: "Ticket-Widget mit drei Zeilen einbetten oder die öffentliche API nutzen: Event-Bundle in einem Aufruf, signierte Webhooks, Keys mit Scopes."
 h1: Drei Zeilen auf jeder Website
 lead: Das Widget ist eine Web Component. Setzen Sie es auf jede Seite, gestalten Sie es mit CSS-Variablen, hören Sie auf seine Events. Alles andere ist eine öffentliche API mit signierten Webhooks.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Bestellungen, Zahlungen, Erstattungen und Session-Änderungen werden mit einer Signatur, die Sie prüfen, an Ihren Endpunkt geliefert. Wiederholungen mit Backoff.
       - title: API-Keys mit Scopes
         text: Ein Key sieht eine Organisation und nur die Scopes, die Sie vergeben. Keys rotieren und widerrufen Sie im Event Center.
-      - title: WordPress-Plugin
-        text: Bestellungen landen in WooCommerce, der Shop funktioniert weiter, Saalplan und Ticket kommen von ArenaSoldOut.com. Mit dem Plugin sind zwei Kunden ohne Ausfallzeit von ArenaSoldOut.com umgezogen.
+      - title: WordPress-Integration
+        text: "Binden Sie das Ticket-Widget mit drei Zeilen Code auf jeder WordPress-Seite ein. Zwei Kunden wechselten ohne Ausfallzeit von ihrem bisherigen Ticketsystem."
       - title: Importe
         text: Sessions, Saalpläne und Kunden aus ArenaSoldOut.com importiert. Andere Systeme über das Event-Bundle und eine CSV mit Kunden.
       - title: OpenAPI

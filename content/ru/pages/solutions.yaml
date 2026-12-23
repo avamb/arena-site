@@ -19,7 +19,7 @@ sections:
       - { title: Гастрольные туры, text: "Одно шоу, много городов и дат, страница на каждого промоутера со своей ссылкой.", link: { label: Для гастрольных туров →, href: /solutions/concert-tours } }
       - { title: Мастер-классы и тренинги, text: "Небольшие группы, повторяющиеся даты, собственные письма и язык ведущего.", link: { label: Для ведущих →, href: /solutions/master-classes } }
       - { title: Площадки и клубы, text: "Ваша площадка, много мероприятий в месяц, одна схема зала для всех, отдельные условия.", link: { label: Для площадок →, href: /solutions/venues } }
-      - { title: Сайты на WordPress, text: "Плагин с заказами WooCommerce; магазин продолжает работать, билеты приходят из ArenaSoldOut.com.", link: { label: Для сайтов на WordPress →, href: /solutions/wordpress } }
+      - { title: Сайты на WordPress, text: "Добавьте виджет билетов на любую страницу WordPress тремя строками кода.", link: { label: Для сайтов на WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Начните продавать сегодня

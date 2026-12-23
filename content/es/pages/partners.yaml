@@ -1,5 +1,5 @@
 title: "Socios: recintos, promotores, agencias y desarrolladores"
-description: "Cómo trabajan con ArenaSoldOut.com los recintos, promotores, agencias WordPress y desarrolladores: páginas de promotor, plugin, widget, API, condiciones aparte."
+description: "Cómo trabajan con ArenaSoldOut.com los recintos, promotores, agencias WordPress y desarrolladores: páginas de promotor, widget, API, condiciones aparte."
 h1: Socios
 lead: Recintos que acogen eventos, promotores que los venden, agencias que construyen las webs de los organizadores, desarrolladores que integran. Cada uno tiene su lugar en la plataforma y una persona del equipo con quien hablar.
 related:
@@ -14,7 +14,7 @@ sections:
     items:
       - { title: Recintos, text: "Un recinto permanente aporta su plano una vez y lo ofrece a cada organizador que lo alquila; condiciones aparte con un porcentaje del precio de la entrada.", link: { label: Recintos y clubes →, href: /solutions/venues } }
       - { title: Promotores, text: "Una página por promotor con su propio enlace y códigos; el organizador ve todos los canales y el promotor ve el suyo.", link: { label: Dónde vendes →, href: /product/sell } }
-      - { title: Agencias WordPress, text: "El plugin lleva los pedidos a WooCommerce; el widget encaja con cualquier tema. El equipo da soporte a la agencia durante el lanzamiento.", link: { label: WordPress →, href: /solutions/wordpress } }
+      - { title: Agencias WordPress, text: "Añade el widget de entradas a cualquier página de WordPress con tres líneas de código.", link: { label: WordPress →, href: /solutions/wordpress } }
       - { title: Desarrolladores, text: "API pública, paquete de evento en una llamada, webhooks firmados, claves con alcance, eventos del widget; importaciones desde ArenaSoldOut.com y otros.", link: { label: Desarrolladores →, href: /developers } }
   - type: faq
     id: questions

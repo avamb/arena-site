@@ -1,7 +1,7 @@
 title: "Bot do Telegram: crie um evento a partir de um cartaz"
 description: "Crie um evento com a foto de um cartaz, confirme o que o bot leu, adicione datas e equipe. Cada venda e reembolso chega ao seu grupo do Telegram em segundos."
 h1: Gerencie o evento pelo Telegram
-lead: O Event Center também está no bot. Uma foto do cartaz basta para começar; cada leitura é um botão para confirmar, nada é publicado sem você.
+lead: "No Telegram você pode criar eventos, remarcar ou cancelar sessões, fazer reembolsos e enviar convites sem lugar marcado. A escolha de assentos específicos para convidados só está disponível no navegador."
 related:
   - { label: Event Center no navegador, href: /#center }
   - { label: Venda no seu site ou no nosso, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "Não. O mesmo Event Center funciona no navegador, no ArenaSoldOut.com, e a equipe pode configurar tudo por você. O Telegram é um dos caminhos, para organizadores que vivem no mensageiro."
       - q: Em quais idiomas o bot fala?
         a: Hoje em inglês, russo e espanhol; outros virão seguindo os idiomas do site.
-      - q: Minha equipe pode usá-lo?
-        a: Sim. Adicione membros da equipe com funções; o grupo de vendas pode incluir todos que precisam ver os pedidos.
+      - q: "Como faço um reembolso no Telegram?"
+        a: "Na conversa privada com o bot, abra o pedido e escolha a opção de reembolso. Confira o valor antes de confirmar."
+      - q: "O que acontece com os ingressos se eu remarcar ou cancelar uma sessão?"
+        a: "Você pode fazer as duas coisas no bot. Os ingressos continuam válidos na nova data. O cancelamento padrão não gera reembolsos automáticos."
+      - q: "Como envio convites?"
+        a: "Na seção de ingressos gratuitos, escolha o evento, a data e a categoria. Para marcar lugares, abra a seleção de assentos no navegador."
+      - q: "Quem pode convidar um colega?"
+        a: "O proprietário pode abrir a seção da equipe nas configurações do bot, escolher a opção de convite, informar o e-mail do colega e definir a função."
       - q: Funciona com o mapa de assentos?
         a: O bot cria eventos com categorias e datas; o mapa de assentos é montado pela equipe e anexado ao evento.
   - type: cta
