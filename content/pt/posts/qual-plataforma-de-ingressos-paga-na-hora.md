@@ -43,6 +43,8 @@ Depois disso, o dinheiro vai da sua conta no provedor de pagamentos para a sua c
 
 O que mais verificar antes de se cadastrar: [Como escolher uma plataforma de venda de ingressos](/pt/blog/como-escolher-plataforma-de-venda-de-ingressos). [Comece a vender](/pt/start).
 
+**Verifique a legislação de todos os países onde você atua.** As regras de venda de ingressos variam de país para país, e alguns recursos, como a taxa de serviço, são permitidos em alguns lugares e proibidos em outros. Antes de começar a vender, confirme com um advogado o que vale no país onde a sua empresa está registrada e nos países da turnê. O organizador é responsável pelo cumprimento da lei.
+
 ## Perguntas frequentes
 
 ### “Na hora” quer dizer que o dinheiro está no banco no mesmo dia?

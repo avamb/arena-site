@@ -43,6 +43,8 @@ Dalej pieniądze trafiają z Twojego konta u operatora płatności na Twoje kont
 
 Co jeszcze sprawdzić przed podłączeniem: [Jak wybrać system sprzedaży biletów](/pl/blog/jak-wybrac-system-sprzedazy-biletow). [Zacznij sprzedaż](/pl/start).
 
+**Sprawdź przepisy wszystkich krajów, w których działasz.** Zasady sprzedaży biletów różnią się w zależności od kraju, a niektóre funkcje, na przykład opłata serwisowa, w jednych miejscach są dozwolone, a w innych zakazane. Przed rozpoczęciem sprzedaży sprawdź z prawnikiem, co obowiązuje w kraju, w którym zarejestrowana jest Twoja firma, i w krajach, do których jedziesz w trasę. Za przestrzeganie prawa odpowiada organizator.
+
 ## Najczęstsze pytania
 
 ### Czy „od razu” oznacza, że pieniądze są w banku tego samego dnia?

@@ -76,6 +76,8 @@ Verifique o que o comprador recebe (um PDF com código de barras e QR code), o q
 
 [Comece com o ArenaSoldOut.com](/pt/start).
 
+**Verifique a legislação de todos os países onde você atua.** As regras de venda de ingressos variam de país para país, e alguns recursos, como a taxa de serviço, são permitidos em alguns lugares e proibidos em outros. Antes de começar a vender, confirme com um advogado o que vale no país onde a sua empresa está registrada e nos países da turnê. O organizador é responsável pelo cumprimento da lei.
+
 ## Perguntas frequentes
 
 ### Vocês divulgam os meus eventos para compradores de outros organizadores?

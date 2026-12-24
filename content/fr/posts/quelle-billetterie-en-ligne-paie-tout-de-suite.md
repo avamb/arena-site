@@ -43,6 +43,8 @@ Ensuite, l'argent passe de votre compte chez le prestataire de paiement à votre
 
 Que vérifier d'autre avant de choisir une billetterie : [Comment choisir une billetterie en ligne](/fr/blog/comment-choisir-une-billetterie-en-ligne). [Commencer à vendre](/fr/start).
 
+**Vérifiez la législation de tous les pays où vous travaillez.** Les règles de vente de billets varient d'un pays à l'autre, et certaines fonctions, comme les frais de service, sont autorisées à certains endroits et interdites ailleurs. Avant de lancer les ventes, vérifiez avec un juriste ce qui s'applique dans le pays où votre société est immatriculée et dans les pays de votre tournée. L'organisateur est responsable du respect de la loi.
+
 ## Questions fréquentes
 
 ### « Tout de suite » veut-il dire que l'argent est à la banque le jour même ?

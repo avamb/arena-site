@@ -76,6 +76,8 @@ Comprueba qué recibe el comprador (un PDF con código de barras y código QR), 
 
 [Empieza con ArenaSoldOut.com](/es/start).
 
+**Comprueba la legislación de todos los países donde trabajas.** Las normas de venta de entradas cambian de un país a otro, y algunas funciones, como el cargo por servicio, están permitidas en unos sitios y prohibidas en otros. Antes de empezar a vender, consulta con un abogado qué normas se aplican en el país donde está registrada tu empresa y en los países de tu gira. El organizador es responsable de cumplir la ley.
+
 ## Preguntas frecuentes
 
 ### ¿ArenaSoldOut.com anuncia mis eventos a los compradores de otros organizadores?

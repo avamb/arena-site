@@ -76,6 +76,8 @@ Prüfen Sie, was der Käufer erhält (ein PDF mit Barcode und QR-Code), womit Si
 
 [Beginnen Sie mit ArenaSoldOut.com](/de/start).
 
+**Prüfen Sie die Gesetze aller Länder, in denen Sie tätig sind.** Die Regeln für den Ticketverkauf unterscheiden sich von Land zu Land, und manche Funktionen, etwa eine Servicegebühr, sind mancherorts erlaubt und anderswo verboten. Klären Sie vor Verkaufsstart mit einem Anwalt, was in dem Land gilt, in dem Ihr Unternehmen registriert ist, und in den Ländern Ihrer Tournee. Für die Einhaltung der Gesetze ist der Veranstalter verantwortlich.
+
 ## Häufige Fragen
 
 ### Werben Sie bei den Käufern anderer Veranstalter für meine Veranstaltungen?

@@ -76,6 +76,8 @@ Check what the buyer receives (a PDF with a barcode and QR code), what you will 
 
 [Start with ArenaSoldOut.com](/start).
 
+**Check the law in every country where you work.** Ticket sales rules differ from country to country, and some features, such as a service fee, are allowed in some places and banned in others. Before sales start, check with a lawyer what applies in the country where your company is registered and in the countries you tour. The organizer is responsible for complying with the law.
+
 ## Frequently asked questions
 
 ### Do you advertise my events to other organizers' buyers?

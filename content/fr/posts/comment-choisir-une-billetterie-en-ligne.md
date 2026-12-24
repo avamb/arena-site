@@ -76,6 +76,8 @@ Vérifiez ce que reçoit l'acheteur (un PDF avec un code-barres et un QR code), 
 
 [Commencez par ArenaSoldOut.com](/fr/start).
 
+**Vérifiez la législation de tous les pays où vous travaillez.** Les règles de vente de billets varient d'un pays à l'autre, et certaines fonctions, comme les frais de service, sont autorisées à certains endroits et interdites ailleurs. Avant de lancer les ventes, vérifiez avec un juriste ce qui s'applique dans le pays où votre société est immatriculée et dans les pays de votre tournée. L'organisateur est responsable du respect de la loi.
+
 ## Questions fréquentes
 
 ### Faites-vous la publicité de mes événements auprès des acheteurs d'autres organisateurs ?

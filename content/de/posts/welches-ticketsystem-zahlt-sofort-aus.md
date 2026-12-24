@@ -43,6 +43,8 @@ Anschließend gelangt das Geld von Ihrem Konto beim Zahlungsanbieter auf Ihr Ban
 
 Was Sie vor dem Anschluss noch prüfen sollten: [Ticketsystem für Veranstalter auswählen](/de/blog/ticketsystem-fuer-veranstalter-auswaehlen). [Verkauf starten](/de/start).
 
+**Prüfen Sie die Gesetze aller Länder, in denen Sie tätig sind.** Die Regeln für den Ticketverkauf unterscheiden sich von Land zu Land, und manche Funktionen, etwa eine Servicegebühr, sind mancherorts erlaubt und anderswo verboten. Klären Sie vor Verkaufsstart mit einem Anwalt, was in dem Land gilt, in dem Ihr Unternehmen registriert ist, und in den Ländern Ihrer Tournee. Für die Einhaltung der Gesetze ist der Veranstalter verantwortlich.
+
 ## Häufige Fragen
 
 ### Bedeutet „sofort“, dass das Geld noch am selben Tag auf der Bank ist?

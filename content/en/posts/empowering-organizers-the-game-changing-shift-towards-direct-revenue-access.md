@@ -44,6 +44,8 @@ From there the money goes from your account with the payment provider to your ac
 
 What else to check before you sign up: [How to choose a ticketing platform](/blog/how-to-choose-a-ticketing-platform). [Start selling](/start).
 
+**Check the law in every country where you work.** Ticket sales rules differ from country to country, and some features, such as a service fee, are allowed in some places and banned in others. Before sales start, check with a lawyer what applies in the country where your company is registered and in the countries you tour. The organizer is responsible for complying with the law.
+
 ## Frequently asked questions
 
 ### Does "right away" mean the money is in the bank the same day?

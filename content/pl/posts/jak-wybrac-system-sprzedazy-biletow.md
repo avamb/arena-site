@@ -76,6 +76,8 @@ Sprawdź, co dostaje kupujący (PDF z kodem kreskowym i kodem QR), czym będzies
 
 [Zacznij z ArenaSoldOut.com](/pl/start).
 
+**Sprawdź przepisy wszystkich krajów, w których działasz.** Zasady sprzedaży biletów różnią się w zależności od kraju, a niektóre funkcje, na przykład opłata serwisowa, w jednych miejscach są dozwolone, a w innych zakazane. Przed rozpoczęciem sprzedaży sprawdź z prawnikiem, co obowiązuje w kraju, w którym zarejestrowana jest Twoja firma, i w krajach, do których jedziesz w trasę. Za przestrzeganie prawa odpowiada organizator.
+
 ## Najczęstsze pytania
 
 ### Czy reklamujecie moje wydarzenia kupującym innych organizatorów?
