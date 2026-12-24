@@ -19,7 +19,7 @@ sections:
       - { title: Tournées, text: "Un spectacle, plusieurs villes et dates, une page par promoteur avec son propre lien.", link: { label: Pour les tournées →, href: /solutions/concert-tours } }
       - { title: Masterclasses et formations, text: "Petits groupes, dates récurrentes, e-mails et langue de l'animateur.", link: { label: Pour les animateurs →, href: /solutions/master-classes } }
       - { title: Salles et clubs, text: "Votre propre salle, de nombreux événements par mois, un plan de salle réutilisé, des conditions distinctes.", link: { label: Pour les salles →, href: /solutions/venues } }
-      - { title: Sites sous WordPress, text: "Plugin avec commandes WooCommerce ; la boutique continue de fonctionner, les billets viennent d'ArenaSoldOut.com.", link: { label: Pour les sites WordPress →, href: /solutions/wordpress } }
+      - { title: Sites sous WordPress, text: "Ajoutez le widget de billetterie à toute page WordPress en trois lignes de code.", link: { label: Pour les sites WordPress →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Commencez à vendre dès aujourd'hui

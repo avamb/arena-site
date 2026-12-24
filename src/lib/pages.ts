@@ -11,6 +11,7 @@ import { localePath, t } from './i18n';
 import type { JsonLdInput } from './jsonld';
 import { plain } from './inline';
 import { withImage } from './author-image';
+import { definition } from './definitions';
 
 export type LoadedPage = PageData & { translated: boolean; markdown: string; jsonld: JsonLdInput };
 
@@ -47,7 +48,14 @@ export async function pageRoutes(): Promise<{ lang: LanguageCode; slug: string }
 }
 
 export async function loadPage(lang: LanguageCode, slug: string): Promise<LoadedPage> {
-  const { page, translated } = await getPage(lang, slug);
+  const { page: source, translated } = await getPage(lang, slug);
+  const page = slug === 'home' ? {
+    ...source,
+    data: {
+      ...source.data,
+      sections: source.data.sections.map((s) => s.type === 'hero' ? { ...s, lead: definition(lang) } : s),
+    },
+  } : source;
   const [providers, markets, pricing, changelog, posts] = await Promise.all([getProviders(), getMarkets(), getPricing(), getChangelog(), getPosts(lang)]);
   const path = localePath(lang, slugToPath(slug));
   const data: PageData = { lang, path, page, providers, markets, pricing, changelog, posts };

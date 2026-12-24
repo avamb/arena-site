@@ -1,11 +1,11 @@
 title: "Sprzedaż biletów na własnej stronie lub na naszej"
-description: "Osadź widget biletowy trzema linijkami, użyj wtyczki WordPress lub udostępnij hostowaną stronę sprzedaży. Kupujący płacą na twoje konto płatności."
+description: "Osadź widget biletowy na swojej stronie, także na WordPressie, lub udostępnij stronę sprzedaży na naszym hostingu. Kupujący płacą na twoje konto płatnicze."
 h1: Na twojej stronie lub na naszej. Pieniądze i tak trafiają do ciebie.
 lead: Dwa sposoby sprzedaży, jedno Event Center za nimi. Osadź widget na stronie, którą już masz, albo udostępnij hostowaną stronę, którą tworzymy w kilka minut. Każde zamówienie trafia na twoje własne konto płatności.
 related:
   - { label: Plany sali zgodne z obiektem, href: /product/seating, text: "Wyślij PDF, szkic lub tabelę rzędów; narysujemy plan za darmo." }
   - { label: Płatności na twoje własne konto, href: /payments, text: "Operatorzy według kraju, statusy, jak podłączyć." }
-  - { label: Strony WordPress, href: /solutions/wordpress, text: "Wtyczka z zamówieniami WooCommerce, dwóch klientów przeszło do ArenaSoldOut.com bez przestoju." }
+  - { label: Strony WordPress, href: /solutions/wordpress, text: "Dodaj widget biletowy do dowolnej strony WordPress za pomocą trzech linii kodu. Dwóch klientów przeszło z poprzedniego systemu biletowego bez przerwy w sprzedaży." }
 sections:
   - type: ways
     id: ways
@@ -16,7 +16,7 @@ sections:
         text: "Twoja strona jest kasą. Osadź widget biletowy na dowolnej podstronie: WordPress, Tilda, Wix, Webflow lub własny kod. Kupujący nie opuszczają twojej domeny."
         bullets:
           - Widget na dowolnej stronie, trzy linijki kodu
-          - Wtyczka WordPress z zamówieniami WooCommerce
+          - Integracja z WordPress
           - Twoje kolory, twoje czcionki, twój język
       - title: Nie masz strony
         text: "Hostujemy stronę sprzedaży: tickets.arenasoldout.com/your-name/your-event. Udostępnij jeden link w mediach społecznościowych, komunikatorach i na plakacie."

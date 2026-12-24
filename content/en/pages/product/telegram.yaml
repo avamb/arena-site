@@ -1,7 +1,7 @@
 title: "The organizer bot in Telegram: event from a poster"
 description: "Create an event from a poster photo, confirm what the bot read, add dates and team. Every sale and refund is posted to your Telegram group within seconds."
 h1: Run the event from Telegram
-lead: The Event Center lives in the bot too. A photo of the poster is enough to start; every reading is a button to confirm, nothing is published without you.
+lead: "In Telegram you can create an event, reschedule or cancel a session, issue refunds and send invitations, including for specific seats: the seating plan opens right in Telegram. You need a browser to upload a guest list from a file."
 related:
   - { label: Event Center in the browser, href: /#center }
   - { label: Sell on your site or ours, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "No. The same Event Center works in the browser on ArenaSoldOut.com, and the team can set everything up for you. Telegram is one way, for organizers who live in the messenger."
       - q: Which languages does the bot speak?
         a: English, Russian and Spanish today; more follow the site languages.
-      - q: Can my team use it?
-        a: Yes. Add team members with roles; the sales group can include everyone who needs to see orders.
+      - q: "How do I issue a refund in Telegram?"
+        a: "In a private chat with the bot, open Orders and refunds, select the order and choose Refund. Check the amount before confirming."
+      - q: "What happens to tickets if I reschedule or cancel a session?"
+        a: "You can do both in the bot. Tickets remain valid after rescheduling. A standard cancellation does not automatically refund buyers."
+      - q: "How do I send invitations?"
+        a: "In a private chat with the bot, open Free tickets, choose Issue invitations, then select the event and date. If the session has a seating plan, choose Select seats and the plan opens right in Telegram. Without a plan, select a category, set the number of tickets and send the guest list."
+      - q: "Who can invite a colleague to the team?"
+        a: "The owner can open Team in the bot settings, choose Invite, enter the colleague’s email address and select a role."
       - q: Does it work with the seating plan?
         a: The bot creates events with categories and dates; a seating plan is built in by the team and attached to the event.
   - type: cta

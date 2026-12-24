@@ -19,7 +19,7 @@ sections:
       - { title: Konzerttourneen, text: "Eine Show, viele Städte und Termine, eine Seite pro Veranstalter mit eigenem Link.", link: { label: Für Konzerttourneen →, href: /solutions/concert-tours } }
       - { title: Workshops und Trainings, text: "Kleine Gruppen, wiederkehrende Termine, eigene E-Mails und Sprache des Gastgebers.", link: { label: Für Gastgeber →, href: /solutions/master-classes } }
       - { title: Spielstätten und Clubs, text: "Ihre eigene Spielstätte, viele Events im Monat, ein mehrfach genutzter Saalplan, eigene Konditionen.", link: { label: Für Spielstätten →, href: /solutions/venues } }
-      - { title: Websites auf WordPress, text: "Plugin mit WooCommerce-Bestellungen; der Shop läuft weiter, die Tickets kommen von ArenaSoldOut.com.", link: { label: Für WordPress-Websites →, href: /solutions/wordpress } }
+      - { title: Websites auf WordPress, text: "Binden Sie das Ticket-Widget mit drei Zeilen Code auf jeder WordPress-Seite ein.", link: { label: Für WordPress-Websites →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Starten Sie heute den Verkauf

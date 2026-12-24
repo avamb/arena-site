@@ -1,5 +1,5 @@
 title: "Para desarrolladores: tres líneas en cualquier web"
-description: "Inserta el widget de entradas con tres líneas o usa la API pública: paquete de evento en una llamada, webhooks firmados, claves con alcance, plugin WordPress."
+description: "Inserta el widget de entradas con tres líneas o usa la API pública: paquete de evento en una llamada, webhooks firmados, claves con alcance."
 h1: Tres líneas en cualquier web
 lead: El widget es un componente web. Colócalo en cualquier página, dale estilo con variables CSS y escucha sus eventos. Todo lo demás es una API pública con webhooks firmados.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Los pedidos, pagos, reembolsos y cambios de sesión se entregan en tu endpoint con una firma que tú verificas. Reintentos con espera creciente.
       - title: Claves de API con alcance
         text: Una clave ve una organización y solo los alcances que concedas. Rota y revoca las claves en el Event Center.
-      - title: Plugin de WordPress
-        text: Los pedidos llegan a WooCommerce, la tienda sigue funcionando, y el plano de asientos y la entrada vienen de ArenaSoldOut.com. Con el plugin se pasaron dos clientes desde ArenaSoldOut.com sin tiempo de inactividad.
+      - title: Integración con WordPress
+        text: "Añade el widget de entradas a cualquier página de WordPress con tres líneas de código. Dos clientes cambiaron de sistema de venta de entradas sin interrupciones."
       - title: Importaciones
         text: Sesiones, planos de asientos y clientes importados desde ArenaSoldOut.com. Otros sistemas, mediante el paquete de evento y un CSV de clientes.
       - title: OpenAPI

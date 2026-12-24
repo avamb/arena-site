@@ -1,11 +1,11 @@
 title: "Vendi biglietti sul tuo sito o su una pagina nostra"
-description: "Inserisci il widget con tre righe, usa il plugin WordPress o condividi una pagina di vendita ospitata. Gli acquirenti pagano sul tuo conto in ogni caso."
+description: "Inserisci il widget di biglietteria sul tuo sito, anche su WordPress, o condividi la pagina di vendita che ospitiamo. I clienti pagano sul tuo conto."
 h1: Il tuo sito, o il nostro. Il denaro va a te in ogni caso.
 lead: Due modi di vendere, un solo Event Center dietro. Inserisci il widget nel sito che hai già, oppure condividi una pagina ospitata che creiamo in pochi minuti. Ogni ordine arriva sul tuo conto di pagamento.
 related:
   - { label: Mappe dei posti fedeli alla struttura, href: /product/seating, text: "Manda un PDF, uno schizzo o una tabella di file; la mappa la disegniamo gratis." }
   - { label: Pagamenti sul tuo conto, href: /payments, text: "Fornitori per paese, stati, come collegarli." }
-  - { label: Siti WordPress, href: /solutions/wordpress, text: "Plugin con ordini WooCommerce, due clienti sono passati da ArenaSoldOut.com senza interruzioni." }
+  - { label: Siti WordPress, href: /solutions/wordpress, text: "Inserisci il widget di biglietteria in qualsiasi pagina WordPress con tre righe di codice. Due clienti sono passati dal precedente sistema di biglietteria senza interruzioni." }
 sections:
   - type: ways
     id: ways
@@ -16,7 +16,7 @@ sections:
         text: "Il tuo sito è il checkout. Inserisci il widget dei biglietti in qualsiasi pagina: WordPress, Tilda, Wix, Webflow o codice personalizzato. Gli acquirenti non lasciano mai il tuo dominio."
         bullets:
           - Widget su qualsiasi sito, tre righe di codice
-          - Plugin WordPress con ordini WooCommerce
+          - Integrazione con WordPress
           - I tuoi colori, i tuoi caratteri, la tua lingua
       - title: Non hai un sito
         text: "Ospitiamo noi la pagina di vendita: tickets.arenasoldout.com/your-name/your-event. Condividi un solo link sui social, nei messenger e sulla locandina."

@@ -1,7 +1,7 @@
 title: "Bot Telegram per organizzatori: evento da una locandina"
 description: "Crea un evento da una foto della locandina, conferma ciò che ha letto, aggiungi date e team. Ogni vendita arriva nel tuo gruppo Telegram in pochi secondi."
 h1: Gestisci l'evento da Telegram
-lead: L'Event Center vive anche nel bot. Basta una foto della locandina per iniziare; ogni lettura è un pulsante da confermare, nulla viene pubblicato senza di te.
+lead: "Su Telegram puoi creare un evento, spostare o annullare una sessione, emettere rimborsi e inviare inviti anche per posti specifici. La pianta della sala si apre direttamente in Telegram. Per caricare la lista degli ospiti da un file ti serve un browser."
 related:
   - { label: Event Center nel browser, href: /#center }
   - { label: Vendi sul tuo sito o sul nostro, href: /product/sell }
@@ -27,8 +27,14 @@ sections:
         a: "No. Lo stesso Event Center funziona nel browser su ArenaSoldOut.com, e il team può configurare tutto per te. Telegram è un modo, per gli organizzatori che vivono nel messenger."
       - q: Quali lingue parla il bot?
         a: Oggi inglese, russo e spagnolo; altre seguono le lingue del sito.
-      - q: Il mio team può usarlo?
-        a: Sì. Aggiungi membri del team con i ruoli; il gruppo delle vendite può includere tutti quelli che devono vedere gli ordini.
+      - q: "Come emetto un rimborso su Telegram?"
+        a: "Nella chat privata con il bot apri l’ordine e scegli il rimborso. Verifica l’importo prima di confermare."
+      - q: "Cosa succede ai biglietti se sposto o annullo una sessione?"
+        a: "Puoi fare entrambe le cose nel bot. I biglietti restano validi per la nuova data. L’annullamento standard non comporta il rimborso automatico."
+      - q: "Come invio gli inviti?"
+        a: "Nella chat privata con il bot, apri la sezione dei biglietti gratuiti, scegli «Emetti inviti», poi seleziona l’evento e la data. Se per la sessione è disponibile la pianta della sala, apri la selezione dei posti. La pianta si apre direttamente in Telegram. Se non c’è una pianta, scegli la categoria, indica il numero di biglietti e invia la lista degli ospiti."
+      - q: "Chi può invitare un collega?"
+        a: "Il proprietario può aprire la sezione del team nelle impostazioni del bot, scegliere l’opzione di invito, inserire l’indirizzo email del collega e assegnargli un ruolo."
       - q: Funziona con la mappa dei posti?
         a: Il bot crea eventi con categorie e date; una mappa dei posti la costruisce il team e la collega all'evento.
   - type: cta

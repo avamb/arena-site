@@ -1,5 +1,5 @@
 title: "Per sviluppatori: tre righe su qualsiasi sito"
-description: "Incorpora il widget con tre righe, o usa l'API pubblica: evento in una chiamata, webhook firmati, chiavi con ambito, eventi del widget, plugin WordPress."
+description: "Incorpora il widget con tre righe, o usa l'API pubblica: evento in una chiamata, webhook firmati, chiavi con ambito, eventi del widget."
 h1: Tre righe su qualsiasi sito
 lead: Il widget è un web component. Mettilo in qualsiasi pagina, stilizzalo con le variabili CSS, ascolta i suoi eventi. Tutto il resto è un'API pubblica con webhook firmati.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Ordini, pagamenti, rimborsi e modifiche alle sessioni arrivano al tuo endpoint con una firma che verifichi tu. Nuovi tentativi con backoff.
       - title: Chiavi API con ambito
         text: Una chiave vede una sola organizzazione e solo gli ambiti che concedi. Ruota e revoca le chiavi nell'Event Center.
-      - title: Plugin WordPress
-        text: Gli ordini arrivano in WooCommerce, il negozio continua a funzionare, la mappa dei posti e il biglietto arrivano da ArenaSoldOut.com. Con il plugin due clienti sono passati da ArenaSoldOut.com senza interruzioni.
+      - title: Integrazione con WordPress
+        text: "Inserisci il widget di biglietteria in qualsiasi pagina WordPress con tre righe di codice. Due clienti sono passati dal precedente sistema di biglietteria senza interruzioni."
       - title: Importazioni
         text: Sessioni, mappe dei posti e clienti importati da ArenaSoldOut.com. Altri sistemi tramite il pacchetto evento e un CSV dei clienti.
       - title: OpenAPI

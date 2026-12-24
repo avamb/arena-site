@@ -1,11 +1,11 @@
 title: "Vendez des billets sur votre site ou sur une page hébergée"
-description: "Widget de billetterie en trois lignes, plugin WordPress ou page de vente hébergée. Les acheteurs paient sur votre propre compte de paiement."
+description: "Intégrez le widget de billetterie à votre site, même sur WordPress, ou partagez la page de vente que nous hébergeons. Les paiements arrivent sur votre compte."
 h1: Votre site, ou le nôtre. L'argent vous revient dans les deux cas.
 lead: Deux façons de vendre, un seul Event Center derrière. Intégrez le widget sur le site que vous avez déjà, ou partagez une page hébergée que nous créons en quelques minutes. Chaque commande arrive sur votre propre compte de paiement.
 related:
   - { label: Des plans de salle fidèles à la salle, href: /product/seating, text: "Envoyez un PDF, un croquis ou un tableau de rangs ; nous dessinons le plan gratuitement." }
   - { label: Paiements sur votre propre compte, href: /payments, text: "Prestataires par pays, statuts, comment connecter." }
-  - { label: Sites WordPress, href: /solutions/wordpress, text: "Plugin avec commandes WooCommerce, deux clients ont migré depuis l'ancien ArenaSoldOut.com sans interruption." }
+  - { label: Sites WordPress, href: /solutions/wordpress, text: "Ajoutez le widget de billetterie à toute page WordPress en trois lignes de code. Deux clients ont quitté leur ancien système de billetterie sans interruption de service." }
 sections:
   - type: ways
     id: ways
@@ -16,7 +16,7 @@ sections:
         text: "Votre site est la caisse. Intégrez le widget de billetterie sur n'importe quelle page : WordPress, Tilda, Wix, Webflow ou code sur mesure. Les acheteurs ne quittent jamais votre domaine."
         bullets:
           - Widget sur n'importe quel site, trois lignes de code
-          - Plugin WordPress avec commandes WooCommerce
+          - Intégration WordPress
           - Vos couleurs, vos polices, votre langue
       - title: Vous n'avez pas de site
         text: "Nous hébergeons la page de vente : tickets.arenasoldout.com/your-name/your-event. Partagez un seul lien sur les réseaux sociaux, les messageries et sur l'affiche."

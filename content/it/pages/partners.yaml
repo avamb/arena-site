@@ -1,5 +1,5 @@
 title: "Partner: strutture, promoter, agenzie WP, sviluppatori"
-description: "Lavorano con ArenaSoldOut.com strutture, promoter, agenzie WordPress e sviluppatori: pagine promoter, plugin, widget, API, condizioni separate per strutture."
+description: "Lavorano con ArenaSoldOut.com strutture, promoter, agenzie WordPress e sviluppatori: pagine promoter, widget, API, condizioni separate per strutture."
 h1: Partner
 lead: Strutture che ospitano eventi, promoter che li vendono, agenzie che costruiscono i siti degli organizzatori, sviluppatori che integrano. Ognuno ha un posto nella piattaforma e una persona del team con cui parlare.
 related:
@@ -14,7 +14,7 @@ sections:
     items:
       - { title: Strutture, text: "Una struttura permanente porta la sua mappa una volta e la offre a ogni organizzatore che la affitta; condizioni separate con una percentuale sul prezzo del biglietto.", link: { label: Strutture e club →, href: /solutions/venues } }
       - { title: Promoter, text: "Una pagina per promoter con link e codici propri; l'organizzatore vede ogni canale, il promoter vede il proprio.", link: { label: Dove vendi →, href: /product/sell } }
-      - { title: Agenzie WordPress, text: "Il plugin porta gli ordini in WooCommerce; il widget si adatta a qualsiasi tema. Il team supporta l'agenzia durante il lancio.", link: { label: WordPress →, href: /solutions/wordpress } }
+      - { title: Agenzie WordPress, text: "Inserisci il widget di biglietteria in qualsiasi pagina WordPress con tre righe di codice.", link: { label: WordPress →, href: /solutions/wordpress } }
       - { title: Sviluppatori, text: "API pubblica, pacchetto evento in una chiamata, webhook firmati, chiavi con ambito, eventi del widget; importazioni da ArenaSoldOut.com e da altri.", link: { label: Sviluppatori →, href: /developers } }
   - type: faq
     id: questions

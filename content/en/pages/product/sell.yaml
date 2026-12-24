@@ -1,12 +1,12 @@
 # Product: where you sell. Facts from BRIEF.md (verified capabilities). H2s are organizers' questions.
 title: "Sell tickets on your own site or on a page we host"
-description: "Embed the ticket widget with three lines, use the WordPress plugin or share a hosted sales page. Buyers pay into your own payment account either way."
+description: "Embed the ticket widget on your site, WordPress included, or share a sales page we host. Buyers pay into your own payment account either way."
 h1: Your site, or ours. The money goes to you either way.
 lead: Two ways to sell, one Event Center behind them. Embed the widget on the site you already have, or share a hosted page we create in minutes. Every order lands in your own payment account.
 related:
   - { label: Seating plans that match the venue, href: /product/seating, text: "Send a PDF, a sketch or a table of rows; we draw the plan for free." }
   - { label: Payments into your own account, href: /payments, text: "Providers by country, statuses, how to connect." }
-  - { label: WordPress sites, href: /solutions/wordpress, text: "Plugin with WooCommerce orders, two clients moved from ArenaSoldOut.com without downtime." }
+  - { label: WordPress sites, href: /solutions/wordpress, text: "Add the ticket widget to any WordPress page with three lines of code. Two clients moved from their previous ticketing system with zero downtime." }
 sections:
   - type: ways
     id: ways
@@ -17,7 +17,7 @@ sections:
         text: "Your site is the checkout. Embed the ticket widget on any page: WordPress, Tilda, Wix, Webflow or custom code. Buyers never leave your domain."
         bullets:
           - Widget on any site, three lines of code
-          - WordPress plugin with WooCommerce orders
+          - WordPress integration
           - Your colours, your fonts, your language
       - title: You do not have a site
         text: "We host the sales page: tickets.arenasoldout.com/your-name/your-event. Share one link in social media, messengers and on the poster."

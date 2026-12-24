@@ -1,5 +1,5 @@
 title: "Dla developerów: trzy linijki na dowolnej stronie"
-description: "Osadź widget trzema linijkami lub użyj API: pakiet wydarzenia jednym wywołaniem, podpisane webhooki, klucze z zakresami, zdarzenia widgetu, wtyczka WordPress."
+description: "Osadź widget trzema linijkami lub użyj API: pakiet wydarzenia jednym wywołaniem, podpisane webhooki, klucze z zakresami, zdarzenia widgetu."
 h1: Trzy linijki na dowolnej stronie
 lead: Widget to komponent webowy. Wstaw go na dowolną stronę, ostyluj zmiennymi CSS, nasłuchuj jego zdarzeń. Cała reszta to publiczne API z podpisanymi webhookami.
 sections:
@@ -32,8 +32,8 @@ sections:
         text: Zamówienia, płatności, zwroty i zmiany sesji są dostarczane na twój endpoint z podpisem, który weryfikujesz. Ponowienia z narastającym opóźnieniem.
       - title: Klucze API z zakresami
         text: Klucz widzi jedną organizację i tylko te zakresy, które nadasz. Klucze obracasz i unieważniasz w Event Center.
-      - title: Wtyczka WordPress
-        text: Zamówienia trafiają do WooCommerce, sklep działa dalej, a plan sali i bilet pochodzą z ArenaSoldOut.com. Dzięki wtyczce dwóch klientów przeszło z ArenaSoldOut.com bez przerwy w działaniu.
+      - title: Integracja z WordPress
+        text: "Dodaj widget biletowy do dowolnej strony WordPress za pomocą trzech linii kodu. Dwóch klientów przeszło z poprzedniego systemu biletowego bez przerwy w sprzedaży."
       - title: Importy
         text: Sesje, plany sali i klienci zaimportowani z ArenaSoldOut.com. Inne systemy przez pakiet wydarzenia i plik CSV z klientami.
       - title: OpenAPI

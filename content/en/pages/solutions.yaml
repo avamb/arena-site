@@ -19,7 +19,7 @@ sections:
       - { title: Concert tours, text: "One show, many cities and dates, a page per promoter with its own link.", link: { label: For concert tours →, href: /solutions/concert-tours } }
       - { title: Master classes and trainings, text: "Small groups, recurring dates, the host's own e-mails and language.", link: { label: For hosts →, href: /solutions/master-classes } }
       - { title: Venues and clubs, text: "Your own venue, many events a month, one seating plan reused, separate terms.", link: { label: For venues →, href: /solutions/venues } }
-      - { title: Sites on WordPress, text: "Plugin with WooCommerce orders; the shop keeps working, tickets come from ArenaSoldOut.com.", link: { label: For WordPress sites →, href: /solutions/wordpress } }
+      - { title: Sites on WordPress, text: "Add the ticket widget to any WordPress page with three lines of code.", link: { label: For WordPress sites →, href: /solutions/wordpress } }
   - type: cta
     id: start
     title: Start selling today
