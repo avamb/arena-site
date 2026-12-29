@@ -58,7 +58,7 @@ export const org = {
 };
 
 export const hosts = {
-  app: 'https://app.arenasoldout.com',
+  events: 'https://events.arenasoldout.com',
   tickets: 'https://tickets.arenasoldout.com',
   api: 'https://api.arenasoldout.com',
   widget: 'https://tickets.arenasoldout.com/widget/v1/arena-tickets.js',

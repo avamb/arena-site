@@ -44,7 +44,7 @@ Run before every PR and on every screen. Automated parts run in CI (`npm run che
 - [ ] Copy against the prototype: every string identical (home) or from the owner (other
       pages); numbers only from `content/data`.
 - [ ] Links: no `#` placeholders left; external links open in the same tab unless they are
-      documentation; `Sign in` goes to app.arenasoldout.com.
+      documentation; `Sign in` goes to https://events.arenasoldout.com from both the header and the menu.
 - [ ] Fonts self-hosted, `font-display: swap`, no layout shift on load.
 - [ ] Printing `/pricing` and `/facts` is readable.
 
