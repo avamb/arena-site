@@ -13,7 +13,12 @@
     return explicit === 'dark'; // light unless the visitor chose dark
   }
 
-  onMount(() => { dark = current(); });
+  function syncTheme() { dark = current(); }
+  onMount(() => {
+    syncTheme();
+    window.addEventListener('aso:theme', syncTheme);
+    return () => window.removeEventListener('aso:theme', syncTheme);
+  });
 
   function toggle() {
     const next = current() ? 'light' : 'dark';

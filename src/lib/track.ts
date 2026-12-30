@@ -10,7 +10,7 @@ export type TrackAction = 'apply' | 'contact' | 'demo' | 'pricing' | 'bot' | 'si
 export function trackAction(href: string | undefined): TrackAction | undefined {
   if (!href) return undefined;
   if (/^https:\/\/t\.me\/EventsCentrBot\b/i.test(href)) return 'bot';
-  if (/^https?:\/\//i.test(href)) return /^https:\/\/app\.arenasoldout\.com\b/i.test(href) ? 'signin' : undefined;
+  if (/^https?:\/\//i.test(href)) return /^https:\/\/events\.arenasoldout\.com(?:[/?#]|$)/i.test(href) ? 'signin' : undefined;
   const path = href.replace(/[?#].*$/, '').replace(/^\/(?:ru|es|cs|no)(?=\/|$)/, '') || '/';
   if (path === '/start') return 'apply';
   if (path === '/contact') return 'contact';

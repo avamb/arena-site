@@ -49,7 +49,7 @@ generation, Pagefind, Umami (server not up; config slot exists), `/help/tickets`
 ```
 
 Header: logo, How it works, Who it is for, Pricing, Event center, Blog; right: Sign in
-(app.arenasoldout.com), language, theme, "Start selling". Footer: Product, Who it is for, For
+(events.arenasoldout.com), language, theme, "Start selling". Footer: Product, Who it is for, For
 developers, Company, Legal; copyright line "© 2019–2026 Arena Sold Out · ABH TEAM OÜ · EU".
 
 ## Content model (section 3.8)

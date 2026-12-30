@@ -15,7 +15,7 @@ const langs = activeLanguages();
 const current = getLanguage(lang);
 /** Short label in the switcher: the language code, except Ukrainian (uk), shown as UA so it is not read as United Kingdom. */
 const badge = (code: string) => (code === 'uk' ? 'UA' : code.toUpperCase());
-const signinHref = nav.signin.href.startsWith('http') ? nav.signin.href : hosts.app;
+const signinHref = nav.signin.href.startsWith('http') ? nav.signin.href : hosts.events;
 const stripped = path.replace(new RegExp(`^/${lang}(?=/|$)`), '') || '/';
 // A page kept to some languages (`languages:` in the English original) sends the others to its parent page.
 const only = pageLanguages(slugOfPath(path));
@@ -23,7 +23,10 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
 ---
 <header class="header">
   <div class="wrap nav">
-    <a class="wordmark" href={localePath(lang, '/')} aria-label={t(lang, 'home')}><Logo label={t(lang, 'logo')} /></a>
+    <a class="wordmark" href={localePath(lang, '/')} aria-label={t(lang, 'home')}>
+      <Logo label={t(lang, 'logo')} />
+      <Logo variant="mark" label={t(lang, 'logo')} />
+    </a>
     <nav class="nav-links" aria-label={t(lang, 'nav.main')}>
       {nav.header.map((l) => <a href={localePath(lang, l.href)}>{l.label}</a>)}
     </nav>
@@ -40,7 +43,7 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
       ) : (
         <span class="lang" aria-label={`${t(lang, 'language')}: ${current.name}`}>{badge(lang)} <Icon name="chevron-down" size={10} /></span>
       )}
-      <ThemeToggle client:load label={t(lang, 'theme.toggle')} />
+      <span class="nav-theme"><ThemeToggle client:load label={t(lang, 'theme.toggle')} /></span>
       <a class="btn btn-ghost btn-sm contact-btn" href={localePath(lang, nav.contact.href)} title={nav.contact.label} data-contact-open><Icon name="message-circle" size={16} /><span>{nav.contact.label}</span></a>
       <a class="btn btn-primary btn-sm" href={localePath(lang, nav.start.href)} data-track={trackLabel(nav.start.href, 'header')}>{nav.start.label}</a>
       <button type="button" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="site-menu" data-label-open={t(lang, 'nav.menu')} data-label-close={t(lang, 'nav.close')}>
@@ -53,18 +56,21 @@ const switchTo = (code: string) => (only && !only.includes(code) ? localePath(co
   <div class="nav-menu" id="site-menu" hidden>
     <nav class="wrap" aria-label={t(lang, 'nav.main')}>
       {nav.header.map((l) => <a href={localePath(lang, l.href)}>{l.label}</a>)}
-      <a href={signinHref}>{nav.signin.label}</a>
+      <a href={signinHref} data-track={trackLabel(signinHref, 'menu')}>{nav.signin.label}</a>
       <a href={localePath(lang, nav.contact.href)} data-contact-open>{nav.contact.label}</a>
     </nav>
-    {langs.length > 1 && (
-      <form class="lang-menu" method="get">
-        <label class="visually-hidden" for="lang-select-menu">{t(lang, 'language')}</label>
-        <select id="lang-select-menu">
-          {langs.map((l) => <option value={switchTo(l.code)} selected={l.code === lang} lang={l.code} title={l.name}>{badge(l.code)}</option>)}
-        </select>
-        <Icon name="chevron-down" size={10} />
-      </form>
-    )}
+    <div class="wrap nav-menu-tools">
+      {langs.length > 1 && (
+        <form class="lang-menu" method="get">
+          <label class="visually-hidden" for="lang-select-menu">{t(lang, 'language')}</label>
+          <select id="lang-select-menu">
+            {langs.map((l) => <option value={switchTo(l.code)} selected={l.code === lang} lang={l.code} title={l.name}>{badge(l.code)}</option>)}
+          </select>
+          <Icon name="chevron-down" size={10} />
+        </form>
+      )}
+      <ThemeToggle client:load label={t(lang, 'theme.toggle')} />
+    </div>
   </div>
 </header>
 <script>

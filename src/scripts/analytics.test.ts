@@ -339,7 +339,11 @@ test('data-track labels: key calls to action only, label alphabet respected', ()
   assert.equal(trackAction('/pricing#packages'), 'pricing');
   assert.equal(trackAction('/demo'), 'demo');
   assert.equal(trackAction('https://t.me/EventsCentrBot'), 'bot');
-  assert.equal(trackAction('https://app.arenasoldout.com'), 'signin');
+  assert.equal(trackAction('https://events.arenasoldout.com/login'), 'signin');
+  assert.equal(trackAction('https://app.arenasoldout.com'), undefined);
+  assert.equal(trackAction('https://events.arenasoldout.com.example.com'), undefined);
+  assert.equal(trackLabel('https://events.arenasoldout.com', 'header'), 'signin.header');
+  assert.equal(trackLabel('https://events.arenasoldout.com', 'menu'), 'signin.menu');
   assert.equal(trackAction('/solutions/concerts'), undefined);
   assert.equal(trackAction('https://example.com/start'), undefined);
   assert.equal(trackLabel('/start', 'hero'), 'apply.hero');
